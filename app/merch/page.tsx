@@ -33,17 +33,19 @@ const GIVEAWAY_END = "TBD"; // TODO: e.g. "January 15, 2027 at 11:59 PM Central 
 const DRAWING_DATE = "TBD"; // TODO: e.g. "January 17, 2027"
 const DRAWING_WHERE = "live on Instagram and YouTube"; // TODO: confirm
 
-// Entries per purchase. Shirts from separate orders with the same email add up.
-const ENTRY_TIERS = [
-  { shirts: "1 shirt", entries: 1 },
-  { shirts: "2 shirts", entries: 3 },
-]; // TODO: confirm tiers
+// Entries per shirt bought. Shirts from separate orders with the same email add up.
+const ENTRIES_PER_SHIRT = 3;
+// Example rows shown under the buy button.
+const ENTRY_EXAMPLES = [1, 2, 3].map((n) => ({
+  shirts: `${n} ${n === 1 ? "shirt" : "shirts"}`,
+  entries: n * ENTRIES_PER_SHIRT,
+}));
 
 // Free entry ("No purchase necessary"). Link to the Google Form.
 const FREE_ENTRY_URL = ""; // TODO: Google Form link
-// A free entry should never be worth less than the best purchase tier,
-// so buying never improves anyone's odds. Keep this equal to the top tier.
-const FREE_ENTRY_ENTRIES = 3;
+// Each free entry form submission is worth exactly what one shirt is worth,
+// and people can submit more than once, so buying never improves anyone's odds.
+const FREE_ENTRY_ENTRIES = ENTRIES_PER_SHIRT;
 
 // Flip to true once a lawyer has reviewed the official rules below.
 // While false, the rules show a "Draft" banner and the page is hidden from Google.
@@ -171,20 +173,23 @@ export default function MerchPage() {
 
               <div className="mt-10 border-t border-offwhite-soft pt-6">
                 <p className="text-sm font-semibold text-forest mb-3">
-                  Every shirt enters you in the giveaway
+                  Every shirt earns {ENTRIES_PER_SHIRT} giveaway entries
                 </p>
                 <ul className="space-y-2">
-                  {ENTRY_TIERS.map((t) => (
+                  {ENTRY_EXAMPLES.map((t) => (
                     <li
                       key={t.shirts}
                       className="flex items-center justify-between text-sm text-charcoal-light font-light border-b border-offwhite-soft pb-2"
                     >
                       <span>{t.shirts}</span>
                       <span className="font-semibold text-forest">
-                        {t.entries} {t.entries === 1 ? "entry" : "entries"}
+                        {t.entries} entries
                       </span>
                     </li>
                   ))}
+                  <li className="text-sm text-charcoal-muted font-light pt-1">
+                    And so on: {ENTRIES_PER_SHIRT} more for every extra shirt.
+                  </li>
                 </ul>
               </div>
             </div>
@@ -210,11 +215,11 @@ export default function MerchPage() {
             {[
               {
                 title: "Buy a shirt",
-                body: "Every shirt earns entries automatically. No extra steps.",
+                body: `Every shirt earns ${ENTRIES_PER_SHIRT} entries automatically. No extra steps.`,
               },
               {
                 title: "Or enter free",
-                body: `No purchase necessary. The free form gives you ${FREE_ENTRY_ENTRIES} entries, the same as the top shirt bundle.`,
+                body: `No purchase necessary. Each free entry form gives you ${FREE_ENTRY_ENTRIES} entries, the same as one shirt, and you can send it more than once.`,
               },
               {
                 title: "Watch the live drawing",
@@ -293,20 +298,18 @@ export default function MerchPage() {
             <Rule title="4. How to enter">
               <span className="block mb-2">
                 <strong className="font-semibold">With a purchase:</strong>{" "}
-                buying shirts on this page during the entry period earns entries
-                as follows:{" "}
-                {ENTRY_TIERS.map(
-                  (t) => `${t.shirts} = ${t.entries} ${t.entries === 1 ? "entry" : "entries"}`
-                ).join("; ")}
-                . Shirts bought in separate orders with the same email address
-                are added together.
+                each shirt bought on this page during the entry period earns{" "}
+                {ENTRIES_PER_SHIRT} entries (for example, 2 shirts earn{" "}
+                {2 * ENTRIES_PER_SHIRT} entries). Shirts bought in separate
+                orders with the same email address are added together.
               </span>
               <span className="block">
                 <strong className="font-semibold">Without a purchase:</strong>{" "}
                 fill out the free entry form linked on this page during the entry
-                period to receive {FREE_ENTRY_ENTRIES} entries. Limit one free
-                entry form per person. Free entries have the same chance of
-                winning as purchase entries.
+                period. Each completed form earns {FREE_ENTRY_ENTRIES} entries,
+                the same as buying one shirt. You may submit the form more than
+                once, and each complete submission counts. Free entries have the
+                same chance of winning as purchase entries.
               </span>
             </Rule>
 
