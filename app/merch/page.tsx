@@ -13,7 +13,9 @@ import SizePicker, { type SizeOption } from "./SizePicker";
 const SHIRT_NAME = "Serafim Dog Training Tee"; // TODO: final shirt name
 const SHIRT_DESCRIPTION =
   "The first official Serafim Dog Training shirt."; // TODO: fabric, fit, color
-const SHIRT_PRICE: number | null = null; // TODO: price in USD, e.g. 35
+const SHIRT_PRICE: number | null = 50; // PROPOSED: $50, waiting on Arthur's OK
+// PROPOSED: shipping is free (set the Stripe shipping rate to $0), waiting on Arthur's OK
+const FREE_SHIPPING = true;
 
 // One Stripe Payment Link per size. Create them in Stripe → Payment Links,
 // then paste each URL here. Leave "" until the link exists.
@@ -44,7 +46,7 @@ const PHOTOS = [
 }));
 
 const DESCRIPTION =
-  "The first official Serafim Dog Training shirt. Every shirt comes with a free month of Serafim Handler Academy.";
+  "The first official Serafim Dog Training shirt. Every order comes with a free month of Serafim Handler Academy.";
 
 export const metadata: Metadata = {
   title: "Merch",
@@ -168,6 +170,11 @@ export default function MerchPage() {
               </h1>
               <p className="text-2xl font-display text-forest mb-6">
                 {SHIRT_PRICE !== null ? `$${SHIRT_PRICE}` : "Price coming soon"}
+                {FREE_SHIPPING && (
+                  <span className="ml-3 align-middle text-sm font-sans font-semibold uppercase tracking-[0.18em] text-gold-dark">
+                    Free shipping
+                  </span>
+                )}
               </p>
               <p className="text-charcoal-light font-light text-lg leading-relaxed mb-6">
                 {SHIRT_DESCRIPTION}
@@ -176,7 +183,7 @@ export default function MerchPage() {
               {/* Perk callout */}
               <div className="mb-8 rounded-sm border border-gold bg-gold/10 px-5 py-4">
                 <p className="text-forest font-semibold">
-                  Every shirt comes with a free month of Serafim Handler Academy
+                  Every order comes with a free month of Serafim Handler Academy
                 </p>
                 <p className="text-sm text-charcoal-light font-light mt-1">
                   Your code shows on the order confirmation right after checkout.{" "}
@@ -197,7 +204,7 @@ export default function MerchPage() {
         <div className="max-w-5xl mx-auto px-6">
           <div className="text-center mb-12">
             <p className="text-gold text-xs uppercase tracking-[0.28em] font-medium mb-4">
-              Included with every shirt
+              Included with every order
             </p>
             <h2 className="font-display text-3xl md:text-5xl text-white font-medium leading-tight mb-6">
               A free month inside Serafim Handler Academy
