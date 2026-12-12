@@ -77,8 +77,7 @@ export default function SizePicker({ sizes }: SizePickerProps) {
 
       <p className="text-sm font-light text-charcoal-muted mt-4 leading-relaxed">
         You&apos;ll choose how many shirts on the secure Stripe checkout page.
-        Want two different sizes? Check out once for each size. Your shirts
-        still count together for entries as long as you use the same email.
+        Want two different sizes? Check out once for each size.
       </p>
     </div>
   );

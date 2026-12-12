@@ -2,16 +2,17 @@ import { existsSync } from "node:fs";
 import path from "node:path";
 import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
 import SizePicker, { type SizeOption } from "./SizePicker";
 
 /* ------------------------------------------------------------------
-   MERCH + GIVEAWAY CONFIG: everything Arthur needs to fill in lives here.
+   MERCH CONFIG: everything Arthur needs to fill in lives here.
    Anything still marked TODO shows a "coming soon" placeholder on the page.
    ------------------------------------------------------------------ */
 
 const SHIRT_NAME = "Serafim Dog Training Tee"; // TODO: final shirt name
 const SHIRT_DESCRIPTION =
-  "The first official Serafim Dog Training shirt. Every shirt you buy also enters you in the giveaway below."; // TODO: fabric, fit, color
+  "The first official Serafim Dog Training shirt."; // TODO: fabric, fit, color
 const SHIRT_PRICE: number | null = null; // TODO: price in USD, e.g. 35
 
 // One Stripe Payment Link per size. Create them in Stripe → Payment Links,
@@ -25,35 +26,13 @@ const SIZES: SizeOption[] = [
   { size: "2XL", href: "" }, // TODO: Stripe Payment Link for 2XL
 ];
 
-// Giveaway
-const PRIZE = "Prize to be announced"; // TODO: e.g. a private training session with Arthur
-const PRIZE_VALUE = "TBD"; // TODO: approximate retail value, e.g. "$300"
-const GIVEAWAY_START = "TBD"; // TODO: e.g. "December 15, 2026 at 12:00 AM Central Time"
-const GIVEAWAY_END = "TBD"; // TODO: e.g. "January 15, 2027 at 11:59 PM Central Time"
-const DRAWING_DATE = "TBD"; // TODO: e.g. "January 17, 2027"
-const DRAWING_WHERE = "live on Instagram and YouTube"; // TODO: confirm
-
-// Entries per shirt bought. Shirts from separate orders with the same email add up.
-const ENTRIES_PER_SHIRT = 3;
-// Example rows shown under the buy button.
-const ENTRY_EXAMPLES = [1, 2, 3].map((n) => ({
-  shirts: `${n} ${n === 1 ? "shirt" : "shirts"}`,
-  entries: n * ENTRIES_PER_SHIRT,
-}));
-
-// Free entry ("No purchase necessary"). Link to the Google Form.
-const FREE_ENTRY_URL = ""; // TODO: Google Form link
-// Each free entry form submission is worth exactly what one shirt is worth,
-// and people can submit more than once, so buying never improves anyone's odds.
-const FREE_ENTRY_ENTRIES = ENTRIES_PER_SHIRT;
-
-// Flip to true once a lawyer has reviewed the official rules below.
-// While false, the rules show a "Draft" banner and the page is hidden from Google.
-const RULES_REVIEWED = false;
+// Flip to true when the page is ready to go public. While false, the page
+// is hidden from Google (it can still be opened by its address).
+const IS_LIVE = false;
 
 /* ------------------------------------------------------------------ */
 
-const SPONSOR = "Serafim K9 LLC, Austin, Texas";
+const ACADEMY_PRICE_NOTE = "$20 / month after your free month · Cancel anytime";
 
 // Drop photos at these paths and they replace the placeholders on the next build.
 const PHOTOS = [
@@ -64,19 +43,50 @@ const PHOTOS = [
   exists: existsSync(path.join(process.cwd(), "public", p.src)),
 }));
 
+const DESCRIPTION =
+  "The first official Serafim Dog Training shirt. Every shirt comes with a free month of Serafim Handler Academy.";
+
 export const metadata: Metadata = {
-  title: "Merch + Giveaway",
-  description:
-    "Get the first official Serafim Dog Training shirt and enter the giveaway. No purchase necessary.",
+  title: "Merch",
+  description: DESCRIPTION,
   alternates: { canonical: "https://www.serafimdogtraining.com/merch" },
   openGraph: {
-    title: "Serafim Dog Training Merch + Giveaway",
-    description:
-      "Get the first official Serafim Dog Training shirt and enter the giveaway. No purchase necessary.",
+    title: "Serafim Dog Training Merch",
+    description: DESCRIPTION,
     url: "https://www.serafimdogtraining.com/merch",
   },
-  robots: { index: RULES_REVIEWED, follow: RULES_REVIEWED },
+  robots: { index: IS_LIVE, follow: IS_LIVE },
 };
+
+const academyIncludes = [
+  {
+    title: "Foundation to advanced training tracks",
+    body: "A full curriculum from day-one foundations through advanced obedience and real-world reliability.",
+  },
+  {
+    title: "Weekly live Q&As",
+    body: "Bring your dog, your video and your questions. You get answers from me directly.",
+  },
+  {
+    title: "Real-world training library",
+    body: "Actual sessions in public, around distractions, on leash and off.",
+  },
+];
+
+const steps = [
+  {
+    title: "Buy your shirt",
+    body: "Pick your size and check out securely with Stripe.",
+  },
+  {
+    title: "Get your code",
+    body: "Your free-month code shows on the order confirmation page right after you pay.",
+  },
+  {
+    title: "Join the Academy",
+    body: "Enter the code when you join Serafim Handler Academy, and your first month is free.",
+  },
+];
 
 function ShirtPlaceholder({ label }: { label: string }) {
   return (
@@ -96,14 +106,6 @@ function ShirtPlaceholder({ label }: { label: string }) {
         {label}
       </p>
     </div>
-  );
-}
-
-function SectionLabel({ children }: { children: React.ReactNode }) {
-  return (
-    <p className="text-gold-dark text-xs uppercase tracking-[0.28em] font-medium mb-4">
-      {children}
-    </p>
   );
 }
 
@@ -158,206 +160,98 @@ export default function MerchPage() {
 
             {/* Details */}
             <div>
-              <SectionLabel>Official Merch · Limited Run</SectionLabel>
+              <p className="text-gold-dark text-xs uppercase tracking-[0.28em] font-medium mb-4">
+                Official Merch · Limited Run
+              </p>
               <h1 className="font-display text-4xl md:text-5xl text-forest font-medium leading-[1.05] tracking-tight mb-4">
                 {SHIRT_NAME}
               </h1>
               <p className="text-2xl font-display text-forest mb-6">
                 {SHIRT_PRICE !== null ? `$${SHIRT_PRICE}` : "Price coming soon"}
               </p>
-              <p className="text-charcoal-light font-light text-lg leading-relaxed mb-8">
+              <p className="text-charcoal-light font-light text-lg leading-relaxed mb-6">
                 {SHIRT_DESCRIPTION}
               </p>
 
-              <SizePicker sizes={SIZES} />
-
-              <div className="mt-10 border-t border-offwhite-soft pt-6">
-                <p className="text-sm font-semibold text-forest mb-3">
-                  Every shirt earns {ENTRIES_PER_SHIRT} giveaway entries
+              {/* Perk callout */}
+              <div className="mb-8 rounded-sm border border-gold bg-gold/10 px-5 py-4">
+                <p className="text-forest font-semibold">
+                  Every shirt comes with a free month of Serafim Handler Academy
                 </p>
-                <ul className="space-y-2">
-                  {ENTRY_EXAMPLES.map((t) => (
-                    <li
-                      key={t.shirts}
-                      className="flex items-center justify-between text-sm text-charcoal-light font-light border-b border-offwhite-soft pb-2"
-                    >
-                      <span>{t.shirts}</span>
-                      <span className="font-semibold text-forest">
-                        {t.entries} entries
-                      </span>
-                    </li>
-                  ))}
-                  <li className="text-sm text-charcoal-muted font-light pt-1">
-                    And so on: {ENTRIES_PER_SHIRT} more for every extra shirt.
-                  </li>
-                </ul>
+                <p className="text-sm text-charcoal-light font-light mt-1">
+                  Your code shows on the order confirmation right after checkout.{" "}
+                  <a href="#academy" className="underline text-forest">
+                    How it works
+                  </a>
+                </p>
               </div>
+
+              <SizePicker sizes={SIZES} />
             </div>
           </div>
         </div>
       </section>
 
-      {/* 2. Giveaway */}
-      <section className="bg-forest py-20 md:py-28">
-        <div className="max-w-4xl mx-auto px-6 text-center">
-          <p className="text-gold text-xs uppercase tracking-[0.28em] font-medium mb-4">
-            The Giveaway
-          </p>
-          <h2 className="font-display text-3xl md:text-5xl text-white font-medium leading-tight mb-6">
-            {PRIZE}
-          </h2>
-          <p className="text-white/75 font-light text-lg leading-relaxed max-w-2xl mx-auto mb-10">
-            Entries close {GIVEAWAY_END}. I&apos;ll draw the winner {DRAWING_WHERE}{" "}
-            on {DRAWING_DATE}, so you can watch it happen.
-          </p>
+      {/* 2. The perk */}
+      <section id="academy" className="bg-forest py-20 md:py-28">
+        <div className="max-w-5xl mx-auto px-6">
+          <div className="text-center mb-12">
+            <p className="text-gold text-xs uppercase tracking-[0.28em] font-medium mb-4">
+              Included with every shirt
+            </p>
+            <h2 className="font-display text-3xl md:text-5xl text-white font-medium leading-tight mb-6">
+              A free month inside Serafim Handler Academy
+            </h2>
+            <p className="text-white/75 font-light text-lg leading-relaxed max-w-2xl mx-auto">
+              Train your dog alongside me and a community of serious handlers,
+              with structured training and direct access to me every week.
+            </p>
+          </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-left mb-12">
-            {[
-              {
-                title: "Buy a shirt",
-                body: `Every shirt earns ${ENTRIES_PER_SHIRT} entries automatically. No extra steps.`,
-              },
-              {
-                title: "Or enter free",
-                body: `No purchase necessary. Each free entry form gives you ${FREE_ENTRY_ENTRIES} entries, the same as one shirt, and you can send it more than once.`,
-              },
-              {
-                title: "Watch the live drawing",
-                body: `The winner is picked at random ${DRAWING_WHERE} and contacted by email.`,
-              },
-            ].map((step, i) => (
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-16">
+            {academyIncludes.map((item) => (
               <div
-                key={step.title}
+                key={item.title}
                 className="bg-forest-card border border-white/10 rounded-sm p-6"
               >
-                <p className="font-display text-gold text-3xl mb-2">{i + 1}</p>
-                <p className="text-white font-semibold mb-2">{step.title}</p>
+                <p className="text-white font-semibold mb-2">{item.title}</p>
                 <p className="text-white/70 font-light text-sm leading-relaxed">
-                  {step.body}
+                  {item.body}
                 </p>
               </div>
             ))}
           </div>
 
-          {FREE_ENTRY_URL ? (
-            <a
-              href={FREE_ENTRY_URL}
-              target="_blank"
-              rel="noopener noreferrer"
+          <div className="text-center mb-8">
+            <p className="text-gold text-xs uppercase tracking-[0.28em] font-medium">
+              How to claim it
+            </p>
+          </div>
+          <ol className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-12">
+            {steps.map((step, i) => (
+              <li key={step.title} className="text-center px-4">
+                <p className="font-display text-gold text-4xl mb-2">{i + 1}</p>
+                <p className="text-white font-semibold mb-2">{step.title}</p>
+                <p className="text-white/70 font-light text-sm leading-relaxed">
+                  {step.body}
+                </p>
+              </li>
+            ))}
+          </ol>
+
+          <div className="text-center">
+            <Link
+              href="/community"
               className="inline-block text-sm tracking-wide px-8 py-4 border border-gold text-gold hover:bg-gold hover:text-forest transition-colors duration-200 font-semibold rounded-sm"
             >
-              Enter for free
-            </a>
-          ) : (
-            <span className="inline-block text-sm tracking-wide px-8 py-4 border border-gold/40 text-gold/50 font-semibold rounded-sm cursor-not-allowed">
-              Free entry form opens soon
-            </span>
-          )}
-          <p className="text-white/50 text-xs font-light mt-4 tracking-wide">
-            No purchase necessary. See the official rules below.
-          </p>
-        </div>
-      </section>
-
-      {/* 3. Official rules */}
-      <section id="rules" className="bg-offwhite py-20 md:py-24">
-        <div className="max-w-3xl mx-auto px-6">
-          {!RULES_REVIEWED && (
-            <div className="mb-8 rounded-sm border border-gold bg-gold/10 px-5 py-4 text-sm text-forest">
-              <strong>Draft.</strong> These rules are a starting draft and have
-              not been reviewed by a lawyer yet.
-            </div>
-          )}
-
-          <SectionLabel>Official Rules</SectionLabel>
-          <h2 className="font-display text-3xl md:text-4xl text-forest font-medium leading-tight mb-8">
-            Serafim Merch Giveaway
-          </h2>
-
-          <div className="space-y-6 text-[15px] font-light leading-relaxed text-charcoal-light">
-            <p className="font-semibold text-forest">
-              NO PURCHASE NECESSARY TO ENTER OR WIN. A PURCHASE WILL NOT
-              INCREASE YOUR CHANCES OF WINNING. VOID WHERE PROHIBITED.
+              See what&apos;s inside the Academy
+            </Link>
+            <p className="text-white/50 text-xs font-light mt-4 tracking-wide">
+              {ACADEMY_PRICE_NOTE}
             </p>
-
-            <Rule title="1. Sponsor">
-              This giveaway is run by {SPONSOR} (&ldquo;Sponsor&rdquo;).
-            </Rule>
-
-            <Rule title="2. Eligibility">
-              Open to legal residents of the 50 United States and the District
-              of Columbia who are 18 or older at the time of entry. Employees of
-              Sponsor and their immediate family members are not eligible.
-            </Rule>
-
-            <Rule title="3. Entry period">
-              The giveaway starts {GIVEAWAY_START} and ends {GIVEAWAY_END}.
-              Entries received after the end time will not count.
-            </Rule>
-
-            <Rule title="4. How to enter">
-              <span className="block mb-2">
-                <strong className="font-semibold">With a purchase:</strong>{" "}
-                each shirt bought on this page during the entry period earns{" "}
-                {ENTRIES_PER_SHIRT} entries (for example, 2 shirts earn{" "}
-                {2 * ENTRIES_PER_SHIRT} entries). Shirts bought in separate
-                orders with the same email address are added together.
-              </span>
-              <span className="block">
-                <strong className="font-semibold">Without a purchase:</strong>{" "}
-                fill out the free entry form linked on this page during the entry
-                period. Each completed form earns {FREE_ENTRY_ENTRIES} entries,
-                the same as buying one shirt. You may submit the form more than
-                once, and each complete submission counts. Free entries have the
-                same chance of winning as purchase entries.
-              </span>
-            </Rule>
-
-            <Rule title="5. Prize">
-              One winner will receive: {PRIZE}. Approximate retail value:{" "}
-              {PRIZE_VALUE}. The prize cannot be transferred or exchanged for
-              cash. Any taxes on the prize are the winner&apos;s responsibility.
-            </Rule>
-
-            <Rule title="6. Drawing and odds">
-              One winner will be selected by random drawing from all eligible
-              entries on {DRAWING_DATE}, {DRAWING_WHERE}. Odds of winning depend
-              on the number of eligible entries received.
-            </Rule>
-
-            <Rule title="7. Winner notification">
-              The winner will be contacted by email within 48 hours of the
-              drawing and must reply within 7 days to claim the prize. If the
-              winner does not respond or is not eligible, an alternate winner
-              will be drawn.
-            </Rule>
-
-            <Rule title="8. General">
-              By entering, you agree to these rules. Sponsor may use the
-              winner&apos;s first name and city to announce the result. Entry
-              information is used only to run this giveaway, as described in our{" "}
-              <a href="/privacy-policy" className="underline text-forest">
-                privacy policy
-              </a>
-              .
-            </Rule>
-
-            <Rule title="9. Platforms">
-              This giveaway is in no way sponsored, endorsed, administered by, or
-              associated with Instagram, Facebook, Meta, YouTube, or TikTok.
-            </Rule>
           </div>
         </div>
       </section>
     </>
-  );
-}
-
-function Rule({ title, children }: { title: string; children: React.ReactNode }) {
-  return (
-    <div>
-      <h3 className="font-semibold text-forest mb-1">{title}</h3>
-      <p>{children}</p>
-    </div>
   );
 }
