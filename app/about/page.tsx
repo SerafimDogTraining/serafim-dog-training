@@ -259,7 +259,7 @@ export default function AboutPage() {
             <div className="order-2 md:order-1 relative">
               <div className="overflow-hidden rounded-sm h-[300px] md:h-auto md:aspect-[4/5]">
                 <Image
-                  src="/images/arthur-korra-mountain.jpg"
+                  src="/images/arthur-korra-hero.jpg"
                   alt="Arthur Serafim, founder of Simplified Dog Training, with Korra"
                   width={600}
                   height={800}
