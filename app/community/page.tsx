@@ -499,10 +499,10 @@ export default function CommunityPage() {
           <div className="relative">
             <div className="overflow-hidden rounded-sm border border-white/10 shadow-2xl bg-white/5">
               <Image
-                src="/images/community-courses-preview.png"
+                src="/images/community-courses-preview-simplified.png"
                 alt="Simplified Handler Academy course library preview"
-                width={1204}
-                height={907}
+                width={1044}
+                height={968}
                 unoptimized
                 className="w-full h-auto block"
                 sizes="(max-width: 1200px) 100vw, 1152px"
