@@ -102,7 +102,7 @@ export default function Footer() {
                 </a>
               ))}
               <a
-                href="mailto:arthur@serafimdogtraining.com"
+                href="mailto:contact@simplifieddogtraining.com"
                 aria-label="Email"
                 className="text-white/50 hover:text-gold transition-colors duration-200"
               >

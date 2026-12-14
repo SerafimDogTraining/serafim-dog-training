@@ -33,7 +33,7 @@ const sections = [
   {
     title: "5. Cancellation Policy",
     content:
-      "Sessions cancelled with at least 24 hours' notice may be rescheduled at no charge, subject to availability. Sessions cancelled with less than 24 hours' notice, or missed without notice, may be charged in full at the Company's discretion. For multi-session programs and board-and-train engagements, cancellation must be requested in writing to arthur@serafimdogtraining.com. Refund eligibility is governed by the Refund Policy, which is incorporated into these Terms by reference.",
+      "Sessions cancelled with at least 24 hours' notice may be rescheduled at no charge, subject to availability. Sessions cancelled with less than 24 hours' notice, or missed without notice, may be charged in full at the Company's discretion. For multi-session programs and board-and-train engagements, cancellation must be requested in writing to contact@simplifieddogtraining.com. Refund eligibility is governed by the Refund Policy, which is incorporated into these Terms by reference.",
   },
   {
     title: "6. Liability Release",
@@ -78,7 +78,7 @@ const sections = [
   {
     title: "14. Contact",
     content:
-      "For questions regarding these Terms, contact us at arthur@serafimdogtraining.com.",
+      "For questions regarding these Terms, contact us at contact@simplifieddogtraining.com.",
   },
 ];
 

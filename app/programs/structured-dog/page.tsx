@@ -174,8 +174,8 @@ export default function StructuredDogPage() {
               </p>
               <p className="text-charcoal-light font-light leading-relaxed text-sm">
                 If you&apos;re not satisfied within 7 days of your first session, we&apos;ll refund you in full. Refund requests must be submitted in writing to{" "}
-                <a href="mailto:arthur@serafimdogtraining.com" className="text-forest hover:text-gold transition-colors underline underline-offset-2">
-                  arthur@serafimdogtraining.com
+                <a href="mailto:contact@simplifieddogtraining.com" className="text-forest hover:text-gold transition-colors underline underline-offset-2">
+                  contact@simplifieddogtraining.com
                 </a>{" "}
                 and include your full name, the date of your first session, and your reason for requesting a refund.
               </p>

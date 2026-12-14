@@ -48,7 +48,7 @@ const sections = [
   {
     title: "8. Your Rights",
     content:
-      "You can ask us at any time what information we have about you, request that we correct it, or ask us to delete it. Just send an email to arthur@serafimdogtraining.com and we'll take care of it.",
+      "You can ask us at any time what information we have about you, request that we correct it, or ask us to delete it. Just send an email to contact@simplifieddogtraining.com and we'll take care of it.",
   },
   {
     title: "9. Changes to This Policy",
@@ -58,7 +58,7 @@ const sections = [
   {
     title: "10. Contact",
     content:
-      "If you have any questions about this Privacy Policy or how we handle your information, please email arthur@serafimdogtraining.com.",
+      "If you have any questions about this Privacy Policy or how we handle your information, please email contact@simplifieddogtraining.com.",
   },
 ];
 

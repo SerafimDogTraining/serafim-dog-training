@@ -127,10 +127,10 @@ export default function BookAConsultPage() {
           <p className="text-center text-xs text-charcoal-muted font-light mt-6">
             Can&apos;t find a time? Email us at{" "}
             <a
-              href="mailto:arthur@serafimdogtraining.com"
+              href="mailto:contact@simplifieddogtraining.com"
               className="text-forest hover:text-gold transition-colors"
             >
-              arthur@serafimdogtraining.com
+              contact@simplifieddogtraining.com
             </a>
           </p>
         </div>

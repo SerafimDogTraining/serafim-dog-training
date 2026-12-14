@@ -118,7 +118,7 @@ export default function TermsOfServicePage() {
         <p className={p}>Failed, returned, or reversed payments may incur a $35 administrative fee per occurrence. If a payment method on file is canceled, declined, or otherwise becomes invalid, Client must provide an updated method within five (5) business days of notification. Failure to do so constitutes a material breach and triggers the default provisions in Section 3.3.</p>
 
         <SubHead title="3.5  Subscription Services" />
-        <p className={p}>Online community memberships and other recurring subscription services automatically renew on the same billing day each month until canceled. Client may cancel at any time through account settings or by emailing arthur@serafimdogtraining.com. Cancellation takes effect at the end of the current billing period; no partial-month refunds are issued.</p>
+        <p className={p}>Online community memberships and other recurring subscription services automatically renew on the same billing day each month until canceled. Client may cancel at any time through account settings or by emailing contact@simplifieddogtraining.com. Cancellation takes effect at the end of the current billing period; no partial-month refunds are issued.</p>
 
         <SubHead title="3.6  Collections" />
         <p className={p}>Client agrees to be responsible for all costs of collection on past-due amounts, including reasonable attorney&apos;s fees and court costs as permitted by Texas Civil Practice and Remedies Code Chapter 38.</p>
@@ -135,7 +135,7 @@ export default function TermsOfServicePage() {
         ]} />
 
         <SubHead title="4.2  Client Cancellation" />
-        <p className={p}>If Client cancels services before program completion, Company will retain only the portion of the program fee earned per the schedule above. Any unearned portion already paid will be refunded within thirty (30) days. Cancellations must be submitted in writing to arthur@serafimdogtraining.com.</p>
+        <p className={p}>If Client cancels services before program completion, Company will retain only the portion of the program fee earned per the schedule above. Any unearned portion already paid will be refunded within thirty (30) days. Cancellations must be submitted in writing to contact@simplifieddogtraining.com.</p>
 
         <SubHead title="4.3  Session Rescheduling" />
         <p className={p}>Sessions canceled or rescheduled with less than 24 hours&apos; notice are forfeited and counted as completed for earned-fee purposes. Sessions canceled with more than 24 hours&apos; notice may be rescheduled within 30 days, subject to Company availability.</p>
@@ -147,12 +147,12 @@ export default function TermsOfServicePage() {
         <p className={p}>Company reserves the right to cancel, suspend, or refuse services at its sole discretion if: (a) the dog poses a safety risk to the trainer or others; (b) information provided by Client was inaccurate or incomplete; (c) Client fails to follow trainer instructions; (d) payment fails; or (e) Client engages in abusive or threatening behavior. Where Company cancels for reasons not the result of Client breach, Company will refund any unearned portion of the fee per the earned-fee schedule.</p>
 
         <SubHead title="4.6  Money-Back Guarantee (Online Community Only)" />
-        <p className={p}>If applicable to Client&apos;s purchase, the online community membership offers a 7-day money-back guarantee. Refund requests must be submitted in writing to arthur@serafimdogtraining.com within 7 days of initial purchase. After 7 days, no refunds are issued. This guarantee applies only to online community memberships.</p>
+        <p className={p}>If applicable to Client&apos;s purchase, the online community membership offers a 7-day money-back guarantee. Refund requests must be submitted in writing to contact@simplifieddogtraining.com within 7 days of initial purchase. After 7 days, no refunds are issued. This guarantee applies only to online community memberships.</p>
 
         {/* 5 */}
         <SectionHead num="5" title="Payment Disputes & Chargebacks" />
         <SubHead title="5.1  Required Pre-Dispute Notice" />
-        <p className={p}>Client agrees to notify Company in writing of any billing concern at arthur@serafimdogtraining.com and allow fourteen (14) days for Company to investigate and respond before initiating a payment dispute or chargeback through Client&apos;s bank or card issuer, except where applicable consumer protection law requires a shorter response period.</p>
+        <p className={p}>Client agrees to notify Company in writing of any billing concern at contact@simplifieddogtraining.com and allow fourteen (14) days for Company to investigate and respond before initiating a payment dispute or chargeback through Client&apos;s bank or card issuer, except where applicable consumer protection law requires a shorter response period.</p>
 
         <SubHead title="5.2  Underlying Payment Obligations" />
         <p className={p}>Initiating a chargeback or payment dispute does not cancel Client&apos;s underlying contractual payment obligations under this Agreement.</p>
@@ -313,7 +313,7 @@ export default function TermsOfServicePage() {
         {/* 18 */}
         <SectionHead num="18" title="Dispute Resolution" />
         <SubHead title="18.1  Informal Resolution" />
-        <p className={p}>The parties agree to first attempt to resolve any dispute through good-faith written communication. Any dispute must be raised in writing to arthur@serafimdogtraining.com within 30 days of the event giving rise to it. Company will respond within 14 days.</p>
+        <p className={p}>The parties agree to first attempt to resolve any dispute through good-faith written communication. Any dispute must be raised in writing to contact@simplifieddogtraining.com within 30 days of the event giving rise to it. Company will respond within 14 days.</p>
 
         <SubHead title="18.2  Governing Law" />
         <p className={p}>This Agreement is governed by and construed in accordance with the laws of the State of Texas, without regard to conflict-of-law principles.</p>
@@ -359,7 +359,7 @@ export default function TermsOfServicePage() {
         </div>
 
         <div className="mt-12 text-center text-xs text-charcoal-muted border-t border-offwhite-soft pt-8">
-          Serafim K9 LLC d/b/a Simplified Dog Training &middot; simplifieddogtraining.com &middot; arthur@serafimdogtraining.com &middot; Austin, TX
+          Serafim K9 LLC d/b/a Simplified Dog Training &middot; simplifieddogtraining.com &middot; contact@simplifieddogtraining.com &middot; Austin, TX
         </div>
 
       </div>
