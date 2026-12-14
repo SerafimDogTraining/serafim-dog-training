@@ -17,9 +17,12 @@ const mainLinks = [
   { href: "/community", label: "Community" },
 ];
 
-// Simplified lockup: cream on the transparent hero header, forest everywhere
-// else. If the SVG fails to load, the text wordmark below shows instead.
-const USE_LOGO_IMAGE = true;
+// LOGO PLACEHOLDER: the new Simplified Dog Training logo isn't picked yet.
+// Until it is, the header shows the text wordmark below in the site's display
+// font. When the logo is ready, drop it in as public/images/logo.png (dark) and
+// public/images/logo-white.png (for the transparent hero header), then set this
+// to true.
+const USE_LOGO_IMAGE = false;
 
 export default function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -71,16 +74,11 @@ export default function Header() {
         <Link href="/" className="flex items-center leading-none group">
           {USE_LOGO_IMAGE && !logoError ? (
             <Image
-              src={
-                !scrolled && isHeroPage
-                  ? "/images/brand/simplified-lockup-cream.svg"
-                  : "/images/brand/simplified-lockup-forest.svg"
-              }
+              src={!scrolled && isHeroPage ? "/images/logo-white.png" : "/images/logo.png"}
               alt="Simplified Dog Training"
-              width={292}
-              height={100}
-              unoptimized
-              className="object-contain h-[52px] w-auto my-3"
+              width={320}
+              height={128}
+              className="object-contain h-[128px] w-auto -my-6"
               priority
               onError={() => setLogoError(true)}
             />

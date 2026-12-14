@@ -49,9 +49,9 @@ export default async function BlogPostPage({ params }: Props) {
     description: post.excerpt,
     datePublished: post.date,
     author: {
-      "@type": "Organization",
-      name: "Simplified Dog Training",
-      url: "https://www.simplifieddogtraining.com",
+      "@type": "Person",
+      name: "Arthur Serafim",
+      url: "https://www.simplifieddogtraining.com/about",
     },
     publisher: {
       "@type": "Organization",
@@ -124,12 +124,12 @@ export default async function BlogPostPage({ params }: Props) {
         <div className="max-w-3xl mx-auto px-6">
           <div className="flex items-center gap-4 mb-12 pb-8 border-b border-offwhite-soft">
             <div className="w-10 h-10 rounded-full bg-forest flex items-center justify-center shrink-0">
-              <span className="text-white text-xs font-semibold">S</span>
+              <span className="text-white text-xs font-semibold">A</span>
             </div>
             <div>
-              <p className="text-sm font-semibold text-charcoal">Simplified Dog Training</p>
+              <p className="text-sm font-semibold text-charcoal">Arthur Serafim</p>
               <p className="text-xs text-charcoal-muted font-light">
-                Dog Training · Austin, TX & Online
+                Dog Trainer · Austin, TX & Online
               </p>
             </div>
           </div>

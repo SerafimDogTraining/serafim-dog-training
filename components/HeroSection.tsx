@@ -53,7 +53,7 @@ export default function HeroSection() {
             <div className="relative overflow-hidden rounded-sm aspect-[4/5] shadow-2xl">
               <Image
                 src="/images/community-hero.jpg"
-                alt="Arthur Serafim, founder of Simplified, and Korra on a mountain summit"
+                alt="Arthur Serafim and Korra on a mountain summit"
                 fill
                 className="object-cover object-[center_55%]"
                 priority
@@ -68,9 +68,9 @@ export default function HeroSection() {
         <div className="border-t border-b border-white/20 py-5 mt-12 md:mt-16">
           <div className="flex flex-wrap justify-center md:justify-around gap-8 md:gap-0 text-white/90">
             {[
-              { stat: "1 Billion+", label: "Founder's Views Across Platforms" },
+              { stat: "1 Billion+", label: "Views Across Platforms" },
               { stat: "Hundreds", label: "of Dogs Trained" },
-              { stat: "600K+", label: "Founder's Followers Across Platforms" },
+              { stat: "600K+", label: "Followers Across Platforms" },
             ].map((item) => (
               <div key={item.stat} className="text-center">
                 <div className="font-display text-2xl font-semibold">{item.stat}</div>

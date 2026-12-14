@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
-    "Simplified Dog Training privacy policy. We collect name, email, and inquiry information. We do not sell your data.",
+    "Serafim Dog Training privacy policy. We collect name, email, and inquiry information. We do not sell your data.",
   alternates: {
     canonical: "https://www.simplifieddogtraining.com/privacy-policy",
   },
@@ -29,7 +29,7 @@ export default function PrivacyPolicyPage() {
             {
               title: "1. Overview",
               content:
-                "Simplified Dog Training (\"we,\" \"us,\" or \"our\") is committed to handling your personal information with care and transparency. This Privacy Policy describes what information we collect, how we use it, and your rights with respect to that information. By visiting this website or submitting a consultation request, you acknowledge and agree to the practices described in this policy.",
+                "Serafim Dog Training (\"we,\" \"us,\" or \"our\") is committed to handling your personal information with care and transparency. This Privacy Policy describes what information we collect, how we use it, and your rights with respect to that information. By visiting this website or submitting a consultation request, you acknowledge and agree to the practices described in this policy.",
             },
             {
               title: "2. Information We Collect",

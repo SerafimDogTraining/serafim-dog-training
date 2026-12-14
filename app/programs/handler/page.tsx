@@ -62,7 +62,7 @@ const phases = [
     number: "04",
     title: "Handler Mastery",
     description:
-      "The final phase focuses on you. By the end, you know how to read, communicate with, and lead your dog without a trainer in the room.",
+      "The final phase focuses on you. By the end, you know how to read, communicate with, and lead your dog without me in the room.",
   },
 ];
 
@@ -220,7 +220,7 @@ export default function HandlerProgramPage() {
                 7-Day Money-Back Guarantee
               </p>
               <p className="text-charcoal-light font-light leading-relaxed text-sm">
-                If you&apos;re not satisfied within 7 days of your first session, we&apos;ll refund you in full. Refund requests must be submitted in writing to{" "}
+                If you&apos;re not satisfied within 7 days of your first session, I&apos;ll refund you in full. Refund requests must be submitted in writing to{" "}
                 <a href="mailto:arthur@serafimdogtraining.com" className="text-forest hover:text-gold transition-colors underline underline-offset-2">
                   arthur@serafimdogtraining.com
                 </a>{" "}
@@ -239,7 +239,7 @@ export default function HandlerProgramPage() {
             well-trained team.&rdquo;
           </p>
           <p className="text-gold text-xs uppercase tracking-widest font-medium">
-            — Arthur Serafim, Founder
+            — Arthur Serafim
           </p>
         </div>
       </section>

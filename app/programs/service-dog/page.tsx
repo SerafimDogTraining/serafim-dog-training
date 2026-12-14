@@ -50,7 +50,7 @@ const faqs = [
   },
   {
     q: "Do I need to be present for training sessions?",
-    a: "Yes — handler education is non-negotiable. You are part of the program. A service dog that only works for our trainer is not a service dog for you.",
+    a: "Yes — handler education is non-negotiable. You are part of the program. A service dog that only works for me is not a service dog for you.",
   },
 ];
 
@@ -189,7 +189,7 @@ export default function ServiceDogPage() {
                 7-Day Money-Back Guarantee
               </p>
               <p className="text-charcoal-light font-light leading-relaxed text-sm">
-                If you&apos;re not satisfied within 7 days of your first session, we&apos;ll refund you in full. Refund requests must be submitted in writing to{" "}
+                If you&apos;re not satisfied within 7 days of your first session, I&apos;ll refund you in full. Refund requests must be submitted in writing to{" "}
                 <a href="mailto:arthur@serafimdogtraining.com" className="text-forest hover:text-gold transition-colors underline underline-offset-2">
                   arthur@serafimdogtraining.com
                 </a>{" "}

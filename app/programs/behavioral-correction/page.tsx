@@ -177,7 +177,7 @@ export default function BehavioralCorrectionPage() {
                 7-Day Money-Back Guarantee
               </p>
               <p className="text-charcoal-light font-light leading-relaxed text-sm">
-                If you&apos;re not satisfied within 7 days of your first session, we&apos;ll refund you in full. Refund requests must be submitted in writing to{" "}
+                If you&apos;re not satisfied within 7 days of your first session, I&apos;ll refund you in full. Refund requests must be submitted in writing to{" "}
                 <a href="mailto:arthur@serafimdogtraining.com" className="text-forest hover:text-gold transition-colors underline underline-offset-2">
                   arthur@serafimdogtraining.com
                 </a>{" "}
@@ -196,7 +196,7 @@ export default function BehavioralCorrectionPage() {
             They need structure, not suppression.&rdquo;
           </p>
           <p className="text-gold text-xs uppercase tracking-widest font-medium">
-            — Arthur Serafim, Founder
+            — Arthur Serafim
           </p>
         </div>
       </section>

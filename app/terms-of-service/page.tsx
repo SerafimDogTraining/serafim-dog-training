@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Terms of Service & Client Agreement | Simplified Dog Training",
+  title: "Terms of Service & Client Agreement | Serafim Dog Training",
   description:
-    "Terms of Service and Client Agreement for Simplified Dog Training. Governing law: Texas.",
+    "Terms of Service and Client Agreement for Serafim Dog Training LLC. Governing law: Texas.",
   alternates: {
     canonical: "https://www.simplifieddogtraining.com/terms-of-service",
   },
@@ -61,11 +61,11 @@ export default function TermsOfServicePage() {
           Terms of Service & Client Agreement
         </h1>
         <p className="text-sm text-charcoal-muted mb-6">
-          Serafim K9 LLC d/b/a Simplified Dog Training · Last Updated: December 2026
+          Serafim Dog Training LLC · Last Updated: April 2026
         </p>
 
         <Notice>
-          IMPORTANT: This Agreement governs your relationship with Serafim K9 LLC d/b/a Simplified Dog Training. By submitting payment or engaging our services, you confirm that you have read and agree to these terms. A separate Liability Waiver, Release of Claims &amp; Assumption of Risk must also be signed before services begin. If you do not agree to these terms, do not submit payment and do not engage our services.
+          IMPORTANT: This Agreement governs your relationship with Serafim Dog Training LLC. By submitting payment or engaging our services, you confirm that you have read and agree to these terms. A separate Liability Waiver, Release of Claims &amp; Assumption of Risk must also be signed before services begin. If you do not agree to these terms, do not submit payment and do not engage our services.
         </Notice>
 
         <div className="h-px bg-gold my-8" />
@@ -73,10 +73,10 @@ export default function TermsOfServicePage() {
         {/* 1 */}
         <SectionHead num="1" title="Contracting Party" />
         <p className={p}>
-          The party providing services under this Agreement is Serafim K9 LLC, a Texas limited liability company (&ldquo;Company&rdquo;). The Company does business under the assumed name &ldquo;Simplified Dog Training.&rdquo; All contracts, invoices, and receipts will reflect this entity name. If Arthur Serafim signs or performs services on behalf of Company, he does so solely in his representative capacity as an owner/member of the LLC, unless this Agreement expressly provides otherwise.
+          The party providing services under this Agreement is Serafim Dog Training LLC, a Texas limited liability company (&ldquo;Company&rdquo;). The Company also does business under the name &ldquo;Serafim Dog Training.&rdquo; All contracts, invoices, and receipts will reflect this entity name. If Arthur Serafim signs or performs services on behalf of Company, he does so solely in his representative capacity as an owner/member of the LLC, unless this Agreement expressly provides otherwise.
         </p>
         <p className={p}>
-          Clients contract with the Company as an entity. References to &ldquo;Simplified,&rdquo; to any individual trainer, or to the founder in marketing materials or conversations do not alter the contracting party.
+          Clients contract with the Company as an entity. References to &ldquo;trainer,&rdquo; &ldquo;Arthur,&rdquo; or &ldquo;Serafim&rdquo; in marketing materials or conversations do not alter the contracting party.
         </p>
 
         {/* 2 */}
@@ -249,13 +249,13 @@ export default function TermsOfServicePage() {
 
         {/* 11 */}
         <SectionHead num="11" title="Service Dog Training — Scope of Services & Shared Responsibility" />
-        <p className={p}>Company provides professional service dog training with the goal of preparing dogs for public access and task performance. Company will work collaboratively with Client to develop the skills, behaviors, and task reliability associated with increased environmental exposure and field readiness.</p>
+        <p className={p}>Serafim Dog Training LLC provides professional service dog training with the goal of preparing dogs for public access and task performance. Company will work collaboratively with Client to develop the skills, behaviors, and task reliability associated with increased environmental exposure and field readiness.</p>
         <p className={p}>Client acknowledges that consistent and reliable performance in public environments depends substantially on the handler&apos;s continued practice, reinforcement, and application of training methods outside of scheduled sessions. Company cannot guarantee outcomes that are contingent on work performed by Client between and after sessions.</p>
         <p className={p}>
-          Company may provide guidance, feedback, or opinion regarding a dog&apos;s progress and readiness for increased exposure to public environments.{" "}
+          Serafim Dog Training LLC may provide guidance, feedback, or opinion regarding a dog&apos;s progress and readiness for increased exposure to public environments.{" "}
           <strong className="uppercase">HOWEVER, SUCH GUIDANCE DOES NOT CONSTITUTE A GUARANTEE, CERTIFICATION, OR REPRESENTATION THAT THE DOG IS SAFE, NON-AGGRESSIVE, OR SUITABLE FOR PUBLIC INTERACTION IN ALL CIRCUMSTANCES.</strong>
         </p>
-        <p className={p}>Company does not certify, evaluate for legal compliance, or guarantee that any dog meets the requirements of the Americans with Disabilities Act or any other applicable law governing service animals.</p>
+        <p className={p}>Serafim Dog Training LLC does not certify, evaluate for legal compliance, or guarantee that any dog meets the requirements of the Americans with Disabilities Act or any other applicable law governing service animals.</p>
         <p className={p}>The decision to present a dog as a service animal, emotional support animal, or therapy dog, expose the dog to public environments, or rely on the dog in any public or third-party setting is made solely at Client&apos;s discretion. Client accepts full responsibility and liability for the dog&apos;s behavior in all environments, INCLUDING situations where Client relied on training guidance, feedback, or opinions provided by Company.</p>
 
         {/* 12 */}
@@ -280,7 +280,7 @@ export default function TermsOfServicePage() {
 
         {/* 14 */}
         <SectionHead num="14" title="Intellectual Property" />
-        <p className={p}>All training materials, written guides, video content, methodologies, frameworks, and proprietary content provided by Company are the exclusive intellectual property of Company and Arthur Serafim. Client is granted a limited, non-exclusive, non-transferable license to use these materials for Client&apos;s personal training use only. Client may NOT:</p>
+        <p className={p}>All training materials, written guides, video content, methodologies, frameworks, and proprietary content provided by Company are the exclusive intellectual property of Serafim Dog Training LLC and Arthur Serafim. Client is granted a limited, non-exclusive, non-transferable license to use these materials for Client&apos;s personal training use only. Client may NOT:</p>
         <Bullets items={[
           "Reproduce, distribute, share, or sell any materials.",
           "Use the materials to train other dogs commercially.",
@@ -359,7 +359,7 @@ export default function TermsOfServicePage() {
         </div>
 
         <div className="mt-12 text-center text-xs text-charcoal-muted border-t border-offwhite-soft pt-8">
-          Serafim K9 LLC d/b/a Simplified Dog Training &middot; simplifieddogtraining.com &middot; arthur@serafimdogtraining.com &middot; Austin, TX
+          Serafim Dog Training LLC &middot; serafimdogtraining.com &middot; arthur@serafimdogtraining.com &middot; Austin, TX
         </div>
 
       </div>
