@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 };
 
 const whatIsIncluded = [
-  "3 sessions 1-on-1 with me",
+  "3 sessions 1-on-1 with a Simplified trainer",
   "How to build structure and clear boundaries from day one",
   "The core commands every dog needs — and how to teach them correctly",
   "Impulse control foundations",
@@ -43,7 +43,7 @@ const faqs = [
   },
   {
     q: "Do I need to be present?",
-    a: "Yes. You're part of the training. A dog that only listens to me is not a trained dog for you — handler education is built into every session.",
+    a: "Yes. You're part of the training. A dog that only listens to our trainer is not a trained dog for you — handler education is built into every session.",
   },
   {
     q: "What if I need more than 3 sessions?",
@@ -173,7 +173,7 @@ export default function StructuredDogPage() {
                 7-Day Money-Back Guarantee
               </p>
               <p className="text-charcoal-light font-light leading-relaxed text-sm">
-                If you&apos;re not satisfied within 7 days of your first session, I&apos;ll refund you in full. Refund requests must be submitted in writing to{" "}
+                If you&apos;re not satisfied within 7 days of your first session, we&apos;ll refund you in full. Refund requests must be submitted in writing to{" "}
                 <a href="mailto:arthur@serafimdogtraining.com" className="text-forest hover:text-gold transition-colors underline underline-offset-2">
                   arthur@serafimdogtraining.com
                 </a>{" "}
@@ -192,7 +192,7 @@ export default function StructuredDogPage() {
             your dog the clarity to succeed.&rdquo;
           </p>
           <p className="text-gold text-xs uppercase tracking-widest font-medium">
-            — Arthur Serafim
+            — Arthur Serafim, Founder
           </p>
         </div>
       </section>

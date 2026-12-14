@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
-    "Privacy Policy for Serafim Dog Training. We collect name, email, and phone from forms and Calendly to contact clients and schedule sessions. We do not sell your data.",
+    "Privacy Policy for Simplified Dog Training. We collect name, email, and phone from forms and Calendly to contact clients and schedule sessions. We do not sell your data.",
   alternates: {
     canonical: "https://www.simplifieddogtraining.com/privacy",
   },
@@ -13,7 +13,7 @@ const sections = [
   {
     title: "1. Overview",
     content:
-      "Serafim Dog Training is a small business based in Austin, Texas. We take your privacy seriously and try to be straightforward about what we collect and why. This Privacy Policy explains the information we collect when you use our website or contact us about training, how we use it, and the choices you have.",
+      "Simplified Dog Training is a small business based in Austin, Texas. We take your privacy seriously and try to be straightforward about what we collect and why. This Privacy Policy explains the information we collect when you use our website or contact us about training, how we use it, and the choices you have.",
   },
   {
     title: "2. Information We Collect",

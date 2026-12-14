@@ -242,7 +242,7 @@ const faqs: Faq[] = [
   },
   {
     q: "Is this balanced training?",
-    a: "Yes. I use a combination of positive reinforcement and correction when appropriate. I believe in teaching dogs clearly and giving them real information.",
+    a: "Yes. We use a combination of positive reinforcement and correction when appropriate. We believe in teaching dogs clearly and giving them real information.",
   },
   {
     q: "What's the refund policy?",
@@ -290,7 +290,7 @@ export default function OffLeashMethodPage() {
               </h1>
               <p className="mx-auto mt-6 max-w-xl text-base font-light leading-relaxed text-white/75 sm:text-lg md:mx-0">
                 The complete training system for achieving voice-only off-leash
-                reliability, built on the same method I used to train Korra.
+                reliability, built on the same method our founder used to train Korra.
               </p>
 
               <div className="mt-9">
@@ -314,7 +314,7 @@ export default function OffLeashMethodPage() {
               <div className="relative h-[220px] w-[220px] shrink-0 overflow-hidden rounded-full border-[3px] border-[#B0883B] sm:h-[280px] sm:w-[280px] md:h-[320px] md:w-[320px]">
                 <Image
                   src={HERO_IMAGE}
-                  alt="Arthur Serafim and Korra off-leash on a mountain summit"
+                  alt="Founder Arthur Serafim and Korra off-leash on a mountain summit"
                   fill
                   priority
                   sizes="(max-width: 640px) 220px, (max-width: 768px) 280px, 320px"
@@ -388,7 +388,7 @@ export default function OffLeashMethodPage() {
                 A structured system.
               </h2>
               <p className="mt-5 max-w-2xl text-base font-light leading-relaxed text-white/70 sm:text-lg">
-                My free videos show you what is possible. This shows you how
+                Our free videos show you what is possible. This shows you how
                 to build it. The Off-Leash Method is a sequenced system. Every
                 module
                 depends on the one before it, so your dog is never asked for
@@ -447,7 +447,7 @@ export default function OffLeashMethodPage() {
                 {hasHeadshot ? (
                   <Image
                     src={ARTHUR_HEADSHOT}
-                    alt="Arthur Serafim, dog trainer in Austin, Texas"
+                    alt="Arthur Serafim, founder of Simplified Dog Training in Austin, Texas"
                     fill
                     sizes="220px"
                     className="object-cover"
@@ -461,16 +461,16 @@ export default function OffLeashMethodPage() {
             </Reveal>
 
             <Reveal delay={100}>
-              <SectionLabel>About the Trainer</SectionLabel>
+              <SectionLabel>About the Founder</SectionLabel>
               <h2 className="font-display text-3xl font-medium leading-tight text-[#16352B] sm:text-4xl">
                 Arthur Serafim
               </h2>
               <p className="mt-4 text-[13px] font-light tracking-wide text-[#16352B]/60">
-                Professional dog trainer. Austin, Texas.
+                Founder, Simplified Dog Training. Austin, Texas.
               </p>
               <div className="mt-6 space-y-5 text-base font-light leading-relaxed text-[#16352B]/80">
                 <p>
-                  I didn&apos;t build this method from a textbook. I built it by
+                  We didn&apos;t build this method from a textbook. We built it by
                   studying the field, applying what actually works, and testing
                   it on hundreds of dogs.
                 </p>
@@ -486,16 +486,16 @@ export default function OffLeashMethodPage() {
                   world training confirms.
                 </p>
                 <p>
-                  What I built on top of that is a system for handlers. Because
+                  What we built on top of that is a system for handlers. Because
                   most owners don&apos;t need more theory. They need a clear
                   sequence, a way to read their own dog, and a framework for
                   communicating with the animal in front of them. That&apos;s
                   what this course is.
                 </p>
                 <p>
-                  I&apos;ve trained hundreds of client dogs across breeds,
+                  We&apos;ve trained hundreds of client dogs across breeds,
                   temperaments, and starting points, and 500,000 owners follow
-                  my content across YouTube, Instagram, TikTok, and Facebook.
+                  our content across YouTube, Instagram, TikTok, and Facebook.
                   This course closes the gap between free content and what it
                   actually takes to build reliability.
                 </p>

@@ -3,14 +3,14 @@ import Image from "next/image";
 import WinsCarousel from "@/components/WinsCarousel";
 
 export const metadata: Metadata = {
-  title: "Serafim Handler Academy — Train Your Dog Alongside Me",
+  title: "Serafim Handler Academy — Train Your Dog Alongside Our Team",
   description:
-    "Real-world obedience. Structured training. Direct access to me and a community of serious handlers. $20/month, cancel anytime.",
+    "Real-world obedience. Structured training. Direct access to our trainers and a community of serious handlers. $20/month, cancel anytime.",
   alternates: { canonical: "https://www.simplifieddogtraining.com/community" },
   openGraph: {
-    title: "Serafim Handler Academy — Train Your Dog Alongside Me",
+    title: "Serafim Handler Academy — Train Your Dog Alongside Our Team",
     description:
-      "Real-world obedience. Structured training. Direct access to me and a community of serious handlers.",
+      "Real-world obedience. Structured training. Direct access to our trainers and a community of serious handlers.",
     url: "https://www.simplifieddogtraining.com/community",
   },
 };
@@ -113,7 +113,7 @@ const whatYouGet = [
   },
   {
     title: "Weekly Live Q&As",
-    body: "Show up live every week. Bring your dog, your video, your questions. You're getting answers from me directly — not a moderator, not a chatbot.",
+    body: "Show up live every week. Bring your dog, your video, your questions. You're getting answers from our trainers directly — not a moderator, not a chatbot.",
   },
   {
     title: "Real-World Training Library",
@@ -130,11 +130,11 @@ const whoBullets = [
 const faqs = [
   {
     q: "What if I'm a complete beginner?",
-    a: "That is exactly who the foundation tracks are built for. You start at day one and move at your own pace, with me available every week to answer your questions directly.",
+    a: "That is exactly who the foundation tracks are built for. You start at day one and move at your own pace, with our trainers available every week to answer your questions directly.",
   },
   {
     q: "How is this different from your 1-on-1 programs?",
-    a: "My 1-on-1 programs are hands-on and done with you directly. The Academy gives you the same method and structure at your own pace, plus weekly live access to me, for a fraction of the cost.",
+    a: "Our 1-on-1 programs are hands-on and done with you directly. The Academy gives you the same method and structure at your own pace, plus weekly live access to our trainers, for a fraction of the cost.",
   },
   {
     q: "How much time does it take each week?",
@@ -187,8 +187,8 @@ export default function CommunityPage() {
               </h1>
               <p className="text-white/75 font-light text-lg leading-relaxed max-w-lg mb-9">
                 Structured training, real-world reliability, and direct access
-                to me every week. Train your dog alongside me and a community of
-                serious handlers.
+                to our trainers every week. Train your dog alongside our team and a
+                community of serious handlers.
               </p>
               <a
                 href={ACADEMY_URL}
@@ -206,7 +206,7 @@ export default function CommunityPage() {
               <div className="relative overflow-hidden rounded-sm aspect-[4/5] shadow-2xl">
                 <Image
                   src="/images/arthur-korra-hero.jpg"
-                  alt="Arthur Serafim with Korra, his black German Shepherd service dog"
+                  alt="Founder Arthur Serafim with Korra, his black German Shepherd service dog"
                   fill
                   className="object-cover"
                   sizes="(max-width: 768px) 100vw, 50vw"
@@ -227,7 +227,7 @@ export default function CommunityPage() {
               Watch this first
             </p>
             <h2 className="font-display text-3xl md:text-4xl text-white font-medium leading-tight">
-              See what training alongside me looks like.
+              See what training alongside our team looks like.
             </h2>
           </div>
           <div
@@ -346,7 +346,7 @@ export default function CommunityPage() {
             600K+
           </p>
           <p className="text-white/70 font-light tracking-wide mt-3 mb-14">
-            dog owners following how I train, across every platform
+            dog owners following how we train, across every platform
           </p>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-5">
             {stats.map((s) => (
@@ -415,21 +415,21 @@ export default function CommunityPage() {
       <section className="bg-forest py-24 md:py-32">
         <div className="max-w-4xl mx-auto px-6">
           <p className="text-gold text-xs uppercase tracking-[0.28em] font-medium mb-5">
-            Meet your trainer
+            Meet the founder
           </p>
           <h2 className="font-display text-4xl md:text-5xl text-white font-medium leading-tight mb-8">
             Arthur Serafim
           </h2>
           <p className="text-white/75 font-light text-lg leading-relaxed mb-6">
-            My approach starts with the relationship. Most of what owners
+            Our approach starts with the relationship. Most of what owners
             struggle with does not come from missing commands. It comes from a
             dog who is overwhelmed, disconnected, or never taught how to be
             neutral in the world.
           </p>
           <p className="text-white/75 font-light text-lg leading-relaxed">
-            I focus on the behavioral and ethological side of your dog, building
-            real engagement and a bond you can actually rely on. I teach the
-            handler, not just the dog, so the results hold long after the
+            We focus on the behavioral and ethological side of your dog, building
+            real engagement and a bond you can actually rely on. Our trainers
+            teach the handler, not just the dog, so the results hold long after the
             session ends.
           </p>
         </div>

@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Refund Policy",
   description:
-    "Serafim Dog Training refund policy. Full refund within 7 calendar days of first session. Non-refundable thereafter.",
+    "Simplified Dog Training refund policy. Full refund within 7 calendar days of first session. Non-refundable thereafter.",
   alternates: {
     canonical: "https://www.simplifieddogtraining.com/refund-policy",
   },
@@ -48,7 +48,7 @@ export default function RefundPolicyPage() {
             {
               title: "1. Refund Eligibility Window",
               content:
-                "You are eligible for a full refund of all fees paid if you request a refund within 7 calendar days of the date on which your first session with Serafim Dog Training is completed. To request a refund, contact us at arthur@serafimdogtraining.com with your full name, the date of your first session, and a refund request. Refunds will be processed within 10 business days to the original payment method.",
+                "You are eligible for a full refund of all fees paid if you request a refund within 7 calendar days of the date on which your first session with Simplified Dog Training is completed. To request a refund, contact us at arthur@serafimdogtraining.com with your full name, the date of your first session, and a refund request. Refunds will be processed within 10 business days to the original payment method.",
             },
             {
               title: "2. Non-Refundable Period",

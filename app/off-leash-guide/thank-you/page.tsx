@@ -28,7 +28,7 @@ export default function OffLeashThankYouPage() {
           (If you don&apos;t see it in a few minutes, check your spam folder.)
         </p>
 
-        <p className="text-[15px] font-light text-[#16352B]">— Arthur</p>
+        <p className="text-[15px] font-light text-[#16352B]">— The Simplified Team</p>
       </div>
     </div>
   );

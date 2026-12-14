@@ -11,7 +11,7 @@ const programs = [
 ];
 
 const companyLinks = [
-  { href: "/about", label: "About Me" },
+  { href: "/about", label: "About Us" },
   { href: "/blog", label: "Blog" },
   { href: "/community", label: "Community" },
   { href: "/book", label: "Book a Free Consult" },
@@ -66,9 +66,14 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-10 mb-10">
           {/* Brand */}
           <div className="md:col-span-1">
-            <div className="font-display text-xl font-semibold text-white mb-1">
-              Simplified Dog Training
-            </div>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/images/brand/simplified-lockup-cream.svg"
+              alt="Simplified Dog Training"
+              width={292}
+              height={100}
+              className="h-14 w-auto mb-3"
+            />
             <div className="text-[9px] font-light tracking-[0.22em] uppercase text-white/50 mb-3">
               In-Person · Austin, TX · Online Worldwide
             </div>

@@ -6,7 +6,7 @@ import OffLeashForm from "./OffLeashForm";
 export const metadata: Metadata = {
   title: "The Off-Leash Reliability Playbook | Simplified Dog Training",
   description:
-    "Free guide: The 3 pillars I use to train reliable off-leash dogs, including my service dog Korra.",
+    "Free guide: The 3 pillars we use to train reliable off-leash dogs, including our founder's service dog Korra.",
   robots: {
     index: false,
     follow: false,
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 };
 
 const bullets = [
-  "The 3-pillar framework I use with every dog, from recall to full off-leash freedom",
+  "The 3-pillar framework we use with every dog, from recall to full off-leash freedom",
   "Why most dogs plateau — and the one shift that breaks through it",
   "A simple 30-minute test to know if your dog is truly ready for off-leash freedom",
 ];
@@ -55,7 +55,7 @@ export default function OffLeashGuidePage() {
           >
             <Image
               src="/images/arthur-korra-summit-offleash.jpg"
-              alt="Arthur Serafim and Korra off-leash on a mountain"
+              alt="Founder Arthur Serafim and Korra off-leash on a mountain"
               width={120}
               height={120}
               style={{
@@ -77,8 +77,8 @@ export default function OffLeashGuidePage() {
           </h1>
 
           <p className="text-base sm:text-lg font-light text-[#16352B]/80 leading-relaxed mb-8">
-            The 3 pillars I use to train reliable off-leash dogs — including my
-            service dog Korra.
+            The 3 pillars we use to train reliable off-leash dogs — including our
+            founder&apos;s service dog Korra.
           </p>
 
           <ul className="space-y-3 mb-8 text-left inline-block">
@@ -96,7 +96,7 @@ export default function OffLeashGuidePage() {
           <OffLeashForm />
 
           <p className="mt-10 text-[11px] uppercase tracking-[0.18em] text-[#16352B]/50 font-medium">
-            By Arthur Serafim — Simplified Dog Training
+            By Simplified Dog Training
           </p>
         </div>
       </div>

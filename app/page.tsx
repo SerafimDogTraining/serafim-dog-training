@@ -23,7 +23,7 @@ const offers = [
     name: "Structured Dog Package",
     price: "$800",
     features: [
-      "3 sessions 1-on-1 with me",
+      "3 sessions 1-on-1 with a Simplified trainer",
       "How to build structure from the start",
       "Best commands to focus on early",
       "How to set your dog up for a successful life",
@@ -35,7 +35,7 @@ const offers = [
     name: "Behavioral Correction",
     price: "$1,600",
     features: [
-      "6 sessions 1-on-1 with me",
+      "6 sessions 1-on-1 with a Simplified trainer",
       "Video review between sessions",
       "1 year free community access (when it launches)",
     ],
@@ -302,7 +302,7 @@ export default function HomePage() {
               educated owners.&rdquo;
             </p>
             <p className="text-gold text-xs uppercase tracking-widest mt-4 font-medium">
-              — Arthur Serafim
+              — Arthur Serafim, Founder
             </p>
           </div>
         </div>
@@ -316,7 +316,7 @@ export default function HomePage() {
             {/* Bio — first on mobile, second on desktop */}
             <div className="order-1 md:order-2 mb-8 md:mb-0">
               <p className="text-gold text-xs uppercase tracking-[0.28em] font-medium mb-5">
-                About Me
+                About Us
               </p>
               <h2 className="font-display text-4xl md:text-5xl text-forest font-medium leading-tight mb-7">
                 Consistent Handlers ={" "}
@@ -324,19 +324,19 @@ export default function HomePage() {
               </h2>
               <div className="space-y-4 text-base font-light leading-relaxed text-charcoal-light mb-10">
                 <p>
-                  I started training dogs in 2020 and built my practice through
-                  results. Based in Austin, TX — I trained Korra as a service
-                  dog from a puppy, and that experience is what made me fall in
-                  love with dog training.
+                  Simplified was founded in Austin, TX by Arthur Serafim, who
+                  started training dogs in 2020 and built the practice through
+                  results. Arthur trained Korra as a service dog from a puppy,
+                  and that experience is what sparked a love of dog training.
                 </p>
                 <p>
-                  I specialize in working dogs, service dog training, and
+                  We specialize in working dogs, service dog training, and
                   behavioral rehabilitation. Every client gets a custom plan
                   built around their specific dog, their specific life, and
                   their specific goals.
                 </p>
                 <p>
-                  I don&apos;t just train dogs — I train handlers. The
+                  We don&apos;t just train dogs — we train handlers. The
                   relationship you build with your dog during this process is as
                   important as any command your dog learns.
                 </p>
@@ -365,7 +365,7 @@ export default function HomePage() {
               <div className="overflow-hidden rounded-sm h-[300px] md:h-auto md:aspect-[4/5]">
                 <Image
                   src="/images/arthur-about.jpg"
-                  alt="Arthur Serafim and Korra"
+                  alt="Arthur Serafim, founder of Simplified, with Korra"
                   width={600}
                   height={800}
                   unoptimized
@@ -420,11 +420,11 @@ export default function HomePage() {
                 Serafim Handler Academy
               </p>
               <h2 className="font-display text-4xl md:text-5xl text-forest font-medium leading-tight mb-5">
-                Train your dog alongside me.
+                Train your dog alongside our team.
               </h2>
               <p className="text-charcoal-light font-light text-lg leading-relaxed mb-3">
                 Structured training tracks, weekly live Q&amp;As, and a
-                real-world training library. Direct access to me and a
+                real-world training library. Direct access to our trainers and a
                 community of serious handlers.
               </p>
               <p className="text-charcoal-muted font-light text-sm">

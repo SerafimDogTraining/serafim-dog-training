@@ -4,14 +4,14 @@ import Image from "next/image";
 export const metadata: Metadata = {
   title: "Book a Free Consult",
   description:
-    "Schedule a free 15-minute call with Arthur Serafim. No obligation — just an honest conversation about your dog and what's possible.",
+    "Schedule a free 15-minute call with our team. No obligation — just an honest conversation about your dog and what's possible.",
   alternates: {
     canonical: "https://www.simplifieddogtraining.com/book-a-consult",
   },
   openGraph: {
     title: "Book a Free Consult — Simplified Dog Training",
     description:
-      "Schedule a free 15-min call with Arthur Serafim — in person in Austin or online.",
+      "Schedule a free 15-min call with our team — in person in Austin or online.",
     url: "https://www.simplifieddogtraining.com/book-a-consult",
   },
 };
@@ -44,7 +44,7 @@ export default function BookAConsultPage() {
               <div className="relative overflow-hidden rounded-sm aspect-[4/5] shadow-2xl">
                 <Image
                   src="/images/arthur-korra-hero.jpg"
-                  alt="Arthur Serafim with Korra"
+                  alt="Arthur Serafim, founder of Simplified, with Korra"
                   fill
                   className="object-cover"
                   sizes="(max-width: 768px) 100vw, 50vw"
@@ -70,7 +70,7 @@ export default function BookAConsultPage() {
               {
                 step: "02",
                 title: "Get an honest assessment",
-                body: "I'll give you a straight answer on whether your dog is a fit for our programs, and which one makes the most sense.",
+                body: "We'll give you a straight answer on whether your dog is a fit for our programs, and which one makes the most sense.",
               },
               {
                 step: "03",

@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Terms of Service",
   description:
-    "Terms of Service for Serafim Dog Training LLC. Governing law: Texas.",
+    "Terms of Service for Simplified Dog Training. Governing law: Texas.",
   alternates: {
     canonical: "https://www.simplifieddogtraining.com/terms",
   },
@@ -13,12 +13,12 @@ const sections = [
   {
     title: "1. Agreement to Terms",
     content:
-      'By accessing this website or engaging the services of Serafim Dog Training LLC ("Company," "we," "us," or "our"), you ("Client," "you," or "your") agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use this website or our services.',
+      'By accessing this website or engaging the services of Serafim K9 LLC d/b/a Simplified Dog Training ("Company," "we," "us," or "our"), you ("Client," "you," or "your") agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use this website or our services.',
   },
   {
     title: "2. Services",
     content:
-      "Serafim Dog Training LLC provides professional dog training services, including private lessons, board-and-train programs, behavioral consultations, service dog preparation, and handler education. Services are delivered in person in Austin, Texas, and online worldwide. The specific scope, format, and duration of any engagement will be defined in the program description, intake materials, or written agreement provided to the Client prior to the start of services.",
+      "Simplified Dog Training provides professional dog training services, including private lessons, board-and-train programs, behavioral consultations, service dog preparation, and handler education. Services are delivered in person in Austin, Texas, and online worldwide. The specific scope, format, and duration of any engagement will be defined in the program description, intake materials, or written agreement provided to the Client prior to the start of services.",
   },
   {
     title: "3. Client Obligations",
@@ -38,7 +38,7 @@ const sections = [
   {
     title: "6. Liability Release",
     content:
-      "Dog training inherently involves working with animals whose behavior cannot be guaranteed. By engaging our services, you acknowledge and accept the risks associated with handling, training, and being in proximity to dogs — including but not limited to bites, scratches, falls, and property damage. To the fullest extent permitted by law, you release Serafim Dog Training LLC, its members, employees, contractors, and agents from any and all claims, liabilities, damages, or expenses arising from incidents involving your dog, except those directly and proximately caused by our gross negligence or willful misconduct during a supervised training session. You remain solely responsible for your dog's behavior, including any injury or damage your dog causes to any person, animal, or property at any time.",
+      "Dog training inherently involves working with animals whose behavior cannot be guaranteed. By engaging our services, you acknowledge and accept the risks associated with handling, training, and being in proximity to dogs — including but not limited to bites, scratches, falls, and property damage. To the fullest extent permitted by law, you release Serafim K9 LLC, its members, employees, contractors, and agents from any and all claims, liabilities, damages, or expenses arising from incidents involving your dog, except those directly and proximately caused by our gross negligence or willful misconduct during a supervised training session. You remain solely responsible for your dog's behavior, including any injury or damage your dog causes to any person, animal, or property at any time.",
   },
   {
     title: "7. Service Dog Training Disclaimer",
@@ -58,12 +58,12 @@ const sections = [
   {
     title: "10. Limitation of Liability",
     content:
-      "To the fullest extent permitted by applicable law, Serafim Dog Training LLC, its members, employees, contractors, and agents shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or for any financial losses, property damage, or personal injury not directly caused by our gross negligence during a supervised training session. Our total aggregate liability for any claim arising out of or related to these Terms or the services shall not exceed the total amount paid by the Client to the Company for the specific service giving rise to the claim.",
+      "To the fullest extent permitted by applicable law, Serafim K9 LLC, its members, employees, contractors, and agents shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or for any financial losses, property damage, or personal injury not directly caused by our gross negligence during a supervised training session. Our total aggregate liability for any claim arising out of or related to these Terms or the services shall not exceed the total amount paid by the Client to the Company for the specific service giving rise to the claim.",
   },
   {
     title: "11. Intellectual Property",
     content:
-      "All written materials, training plans, videos, handouts, and digital content provided by Serafim Dog Training LLC remain the intellectual property of the Company. Materials are licensed to the Client for personal use only and may not be reproduced, redistributed, or used for commercial purposes without written permission.",
+      "All written materials, training plans, videos, handouts, and digital content provided by Simplified Dog Training remain the intellectual property of the Company. Materials are licensed to the Client for personal use only and may not be reproduced, redistributed, or used for commercial purposes without written permission.",
   },
   {
     title: "12. Governing Law and Dispute Resolution",

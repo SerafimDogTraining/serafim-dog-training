@@ -5,7 +5,7 @@ import { getAllPosts, formatDate } from "@/lib/blog";
 export const metadata: Metadata = {
   title: "Blog",
   description:
-    "Dog training tips, service dog insights, and behavioral guidance from Arthur Serafim.",
+    "Dog training tips, service dog insights, and behavioral guidance from the Simplified team.",
   alternates: { canonical: "https://www.simplifieddogtraining.com/blog" },
   openGraph: {
     title: "Blog — Simplified Dog Training",
