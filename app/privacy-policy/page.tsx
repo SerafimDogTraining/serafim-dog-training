@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   description:
     "Serafim Dog Training privacy policy. We collect name, email, and inquiry information. We do not sell your data.",
   alternates: {
-    canonical: "https://www.serafimdogtraining.com/privacy-policy",
+    canonical: "https://www.simplifieddogtraining.com/privacy-policy",
   },
   robots: { index: false },
 };

@@ -6,12 +6,12 @@ export const metadata: Metadata = {
   title: "Serafim Handler Academy — Train Your Dog Alongside Me",
   description:
     "Real-world obedience. Structured training. Direct access to me and a community of serious handlers. $20/month, cancel anytime.",
-  alternates: { canonical: "https://www.serafimdogtraining.com/community" },
+  alternates: { canonical: "https://www.simplifieddogtraining.com/community" },
   openGraph: {
     title: "Serafim Handler Academy — Train Your Dog Alongside Me",
     description:
       "Real-world obedience. Structured training. Direct access to me and a community of serious handlers.",
-    url: "https://www.serafimdogtraining.com/community",
+    url: "https://www.simplifieddogtraining.com/community",
   },
 };
 

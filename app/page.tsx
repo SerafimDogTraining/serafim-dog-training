@@ -5,15 +5,15 @@ import HeroSection from "@/components/HeroSection";
 import ReviewsCarousel from "@/components/ReviewsCarousel";
 
 export const metadata: Metadata = {
-  title: "Austin Dog Trainer | Service Dog Training | Serafim Dog Training",
+  title: "Austin Dog Trainer | Service Dog Training | Simplified Dog Training",
   description:
     "Expert dog training in Austin, TX. Specializing in service dogs, working dogs, and behavioral rehabilitation. Book a free 15-min consult today.",
-  alternates: { canonical: "https://www.serafimdogtraining.com" },
+  alternates: { canonical: "https://www.simplifieddogtraining.com" },
   openGraph: {
-    title: "Austin Dog Trainer | Service Dog Training | Serafim Dog Training",
+    title: "Austin Dog Trainer | Service Dog Training | Simplified Dog Training",
     description:
       "Expert dog training in Austin, TX. Specializing in service dogs, working dogs, and behavioral rehabilitation. Book a free 15-min consult today.",
-    url: "https://www.serafimdogtraining.com",
+    url: "https://www.simplifieddogtraining.com",
   },
 };
 
@@ -138,10 +138,10 @@ const trustBadges = [
 const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
-  name: "Serafim Dog Training",
+  name: "Simplified Dog Training",
   description:
     "Expert dog training — in person in Austin, online everywhere. Working dogs, service dogs, and behavioral rehabilitation.",
-  url: "https://www.serafimdogtraining.com",
+  url: "https://www.simplifieddogtraining.com",
   areaServed: [
     { "@type": "City", name: "Austin", containedInPlace: "Texas, US" },
     { "@type": "Country", name: "United States" },

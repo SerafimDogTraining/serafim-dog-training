@@ -3,17 +3,17 @@ import Image from "next/image";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Service Dog Training Austin | Task-Trained Service Dogs | Serafim",
+  title: "Service Dog Training Austin | Task-Trained Service Dogs | Simplified Dog Training",
   description:
     "Austin service dog training — task work, public access, and handler education. Build a reliable service or therapy dog. Book a free consult.",
   alternates: {
-    canonical: "https://www.serafimdogtraining.com/programs/service-dog",
+    canonical: "https://www.simplifieddogtraining.com/programs/service-dog",
   },
   openGraph: {
-    title: "Service Dog Program — Serafim Dog Training",
+    title: "Service Dog Program — Simplified Dog Training",
     description:
       "Service and therapy dog training — in person in Austin, online everywhere. Real task training, public access, and handler education.",
-    url: "https://www.serafimdogtraining.com/programs/service-dog",
+    url: "https://www.simplifieddogtraining.com/programs/service-dog",
   },
 };
 

@@ -17,6 +17,13 @@ const mainLinks = [
   { href: "/community", label: "Community" },
 ];
 
+// LOGO PLACEHOLDER: the new Simplified Dog Training logo isn't picked yet.
+// Until it is, the header shows the text wordmark below in the site's display
+// font. When the logo is ready, drop it in as public/images/logo.png (dark) and
+// public/images/logo-white.png (for the transparent hero header), then set this
+// to true.
+const USE_LOGO_IMAGE = false;
+
 export default function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [programsOpen, setProgramsOpen] = useState(false);
@@ -65,10 +72,10 @@ export default function Header() {
       <div className="max-w-6xl mx-auto px-6 py-0 flex items-center justify-between">
         {/* Logo */}
         <Link href="/" className="flex items-center leading-none group">
-          {!logoError ? (
+          {USE_LOGO_IMAGE && !logoError ? (
             <Image
               src={!scrolled && isHeroPage ? "/images/logo-white.png" : "/images/logo.png"}
-              alt="Serafim Dog Training"
+              alt="Simplified Dog Training"
               width={320}
               height={128}
               className="object-contain h-[128px] w-auto -my-6"
@@ -82,7 +89,7 @@ export default function Header() {
                   scrolled || !isHeroPage ? "text-forest" : "text-white"
                 }`}
               >
-                Serafim Dog Training
+                Simplified Dog Training
               </span>
               <span
                 className={`text-[9px] font-sans font-medium tracking-[0.22em] uppercase mt-0.5 transition-colors duration-200 ${

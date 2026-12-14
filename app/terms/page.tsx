@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   description:
     "Terms of Service for Serafim Dog Training LLC. Governing law: Texas.",
   alternates: {
-    canonical: "https://www.serafimdogtraining.com/terms",
+    canonical: "https://www.simplifieddogtraining.com/terms",
   },
 };
 

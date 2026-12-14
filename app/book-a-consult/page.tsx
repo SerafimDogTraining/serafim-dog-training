@@ -6,13 +6,13 @@ export const metadata: Metadata = {
   description:
     "Schedule a free 15-minute call with Arthur Serafim. No obligation — just an honest conversation about your dog and what's possible.",
   alternates: {
-    canonical: "https://www.serafimdogtraining.com/book-a-consult",
+    canonical: "https://www.simplifieddogtraining.com/book-a-consult",
   },
   openGraph: {
-    title: "Book a Free Consult — Serafim Dog Training",
+    title: "Book a Free Consult — Simplified Dog Training",
     description:
       "Schedule a free 15-min call with Arthur Serafim — in person in Austin or online.",
-    url: "https://www.serafimdogtraining.com/book-a-consult",
+    url: "https://www.simplifieddogtraining.com/book-a-consult",
   },
 };
 
@@ -115,7 +115,7 @@ export default function BookAConsultPage() {
             style={{ minHeight: "700px" }}
           >
             <iframe
-              src={`${CALENDLY_URL}?embed_domain=serafimdogtraining.com&embed_type=Inline&hide_gdpr_banner=1`}
+              src={`${CALENDLY_URL}?embed_domain=simplifieddogtraining.com&embed_type=Inline&hide_gdpr_banner=1`}
               width="100%"
               height="700"
               frameBorder="0"

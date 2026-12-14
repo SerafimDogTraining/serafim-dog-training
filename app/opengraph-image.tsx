@@ -54,7 +54,7 @@ export default function OGImage() {
             maxWidth: 820,
           }}
         >
-          Serafim Dog Training
+          Simplified Dog Training
         </div>
 
         {/* Subhead */}
@@ -85,7 +85,7 @@ export default function OGImage() {
             letterSpacing: "2px",
           }}
         >
-          serafimdogtraining.com
+          simplifieddogtraining.com
         </div>
 
         {/* Large ghosted "S" — decorative */}

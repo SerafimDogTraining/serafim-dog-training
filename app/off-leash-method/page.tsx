@@ -32,17 +32,17 @@ const PRICE = 197;
 const PLAN_PAYMENT = 67;
 
 export const metadata: Metadata = {
-  title: "The Off-Leash Method | Serafim Dog Training",
+  title: "The Off-Leash Method | Simplified Dog Training",
   description:
     "The complete training system for voice-only off-leash reliability, built on the same method used to train Korra. 22 core videos, 3 pillars, 30-day guarantee.",
   alternates: {
-    canonical: "https://www.serafimdogtraining.com/off-leash-method",
+    canonical: "https://www.simplifieddogtraining.com/off-leash-method",
   },
   openGraph: {
-    title: "The Off-Leash Method | Serafim Dog Training",
+    title: "The Off-Leash Method | Simplified Dog Training",
     description:
       "Finally. An off-leash dog you can trust. The complete system for voice-only off-leash reliability.",
-    url: "https://www.serafimdogtraining.com/off-leash-method",
+    url: "https://www.simplifieddogtraining.com/off-leash-method",
     images: ["/images/arthur-korra-summit-offleash.jpg"],
   },
 };

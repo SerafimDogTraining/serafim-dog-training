@@ -2,17 +2,17 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Advanced Dog Training Austin | The Handler Program | Serafim",
+  title: "Advanced Dog Training Austin | The Handler Program | Simplified Dog Training",
   description:
     "The most comprehensive dog training experience — 12 sessions of advanced handler education, real-world proofing, and complete transformation. Austin + online.",
   alternates: {
-    canonical: "https://www.serafimdogtraining.com/programs/handler",
+    canonical: "https://www.simplifieddogtraining.com/programs/handler",
   },
   openGraph: {
-    title: "The Handler Program — Serafim Dog Training",
+    title: "The Handler Program — Simplified Dog Training",
     description:
       "Our most comprehensive experience — deep handler education, advanced training, and complete dog transformation.",
-    url: "https://www.serafimdogtraining.com/programs/handler",
+    url: "https://www.simplifieddogtraining.com/programs/handler",
   },
 };
 

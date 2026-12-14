@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   description:
     "Serafim Dog Training refund policy. Full refund within 7 calendar days of first session. Non-refundable thereafter.",
   alternates: {
-    canonical: "https://www.serafimdogtraining.com/refund-policy",
+    canonical: "https://www.simplifieddogtraining.com/refund-policy",
   },
   robots: { index: false },
 };

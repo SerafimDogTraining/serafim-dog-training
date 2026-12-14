@@ -22,12 +22,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: post.title,
     description: post.excerpt,
     alternates: {
-      canonical: `https://www.serafimdogtraining.com/blog/${slug}`,
+      canonical: `https://www.simplifieddogtraining.com/blog/${slug}`,
     },
     openGraph: {
-      title: `${post.title} — Serafim Dog Training`,
+      title: `${post.title} — Simplified Dog Training`,
       description: post.excerpt,
-      url: `https://www.serafimdogtraining.com/blog/${slug}`,
+      url: `https://www.simplifieddogtraining.com/blog/${slug}`,
       type: "article",
       publishedTime: post.date,
       ...(post.coverImage && { images: [{ url: post.coverImage }] }),
@@ -51,12 +51,12 @@ export default async function BlogPostPage({ params }: Props) {
     author: {
       "@type": "Person",
       name: "Arthur Serafim",
-      url: "https://www.serafimdogtraining.com/about",
+      url: "https://www.simplifieddogtraining.com/about",
     },
     publisher: {
       "@type": "Organization",
-      name: "Serafim Dog Training",
-      url: "https://www.serafimdogtraining.com",
+      name: "Simplified Dog Training",
+      url: "https://www.simplifieddogtraining.com",
     },
     ...(post.coverImage && { image: post.coverImage }),
   };

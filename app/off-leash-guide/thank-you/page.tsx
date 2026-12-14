@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Check Your Email | Serafim Dog Training",
+  title: "Check Your Email | Simplified Dog Training",
   description:
     "Your Off-Leash Reliability Playbook is on its way. Check your inbox.",
   robots: {

@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   description:
     "Terms of Service and Client Agreement for Serafim Dog Training LLC. Governing law: Texas.",
   alternates: {
-    canonical: "https://www.serafimdogtraining.com/terms-of-service",
+    canonical: "https://www.simplifieddogtraining.com/terms-of-service",
   },
   robots: { index: false },
 };

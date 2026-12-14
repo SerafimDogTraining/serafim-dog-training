@@ -4,7 +4,7 @@ import Analytics from "./Analytics";
 import OffLeashForm from "./OffLeashForm";
 
 export const metadata: Metadata = {
-  title: "The Off-Leash Reliability Playbook | Serafim Dog Training",
+  title: "The Off-Leash Reliability Playbook | Simplified Dog Training",
   description:
     "Free guide: The 3 pillars I use to train reliable off-leash dogs, including my service dog Korra.",
   robots: {
@@ -69,7 +69,7 @@ export default function OffLeashGuidePage() {
 
           {/* Wordmark — plain text, not a link (page has no outbound nav) */}
           <p className="text-sm sm:text-base uppercase tracking-[0.22em] font-semibold text-[#16352B] mb-8">
-            Serafim Dog Training
+            Simplified Dog Training
           </p>
 
           <h1 className="font-display text-3xl sm:text-4xl font-semibold text-[#16352B] leading-[1.15] mb-4">
@@ -96,7 +96,7 @@ export default function OffLeashGuidePage() {
           <OffLeashForm />
 
           <p className="mt-10 text-[11px] uppercase tracking-[0.18em] text-[#16352B]/50 font-medium">
-            By Arthur Serafim — Serafim Dog Training
+            By Arthur Serafim — Simplified Dog Training
           </p>
         </div>
       </div>

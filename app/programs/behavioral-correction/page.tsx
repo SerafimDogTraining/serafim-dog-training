@@ -2,18 +2,18 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Dog Behavioral Correction Austin | Reactive Dog Training | Serafim",
+  title: "Dog Behavioral Correction Austin | Reactive Dog Training | Simplified Dog Training",
   description:
     "Fix reactive, aggressive, or anxious dog behavior at the root. Expert behavioral correction in Austin, TX — in-person and online. Book a free consult.",
   alternates: {
     canonical:
-      "https://www.serafimdogtraining.com/programs/behavioral-correction",
+      "https://www.simplifieddogtraining.com/programs/behavioral-correction",
   },
   openGraph: {
-    title: "Behavioral Correction Program — Serafim Dog Training",
+    title: "Behavioral Correction Program — Simplified Dog Training",
     description:
       "Correct reactive, aggressive, or anxious behavior — we go to the root cause, not just the surface.",
-    url: "https://www.serafimdogtraining.com/programs/behavioral-correction",
+    url: "https://www.simplifieddogtraining.com/programs/behavioral-correction",
   },
 };
 

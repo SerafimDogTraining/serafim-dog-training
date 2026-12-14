@@ -18,15 +18,15 @@ const cormorant = Cormorant_Garamond({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://www.serafimdogtraining.com"),
+  metadataBase: new URL("https://www.simplifieddogtraining.com"),
   title: {
-    default: "Serafim Dog Training",
-    template: "%s | Serafim Dog Training",
+    default: "Simplified Dog Training",
+    template: "%s | Simplified Dog Training",
   },
   description:
     "Expert dog training — in person in Austin, online everywhere. Working dogs, service dogs, and behavioral rehabilitation. Every dog gets a custom plan.",
   openGraph: {
-    siteName: "Serafim Dog Training",
+    siteName: "Simplified Dog Training",
     locale: "en_US",
     type: "website",
   },

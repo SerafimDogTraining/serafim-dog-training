@@ -25,7 +25,7 @@ const legalLinks = [
 
 const socials = [
   {
-    href: "https://www.instagram.com/serafimdogtraining",
+    href: "https://www.instagram.com/simplified.dog.training",
     label: "Instagram",
     icon: (
       <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -34,7 +34,7 @@ const socials = [
     ),
   },
   {
-    href: "https://www.tiktok.com/@serafimdogtraining",
+    href: "https://www.tiktok.com/@simplified.dog.training",
     label: "TikTok",
     icon: (
       <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -67,7 +67,7 @@ export default function Footer() {
           {/* Brand */}
           <div className="md:col-span-1">
             <div className="font-display text-xl font-semibold text-white mb-1">
-              Serafim Dog Training
+              Simplified Dog Training
             </div>
             <div className="text-[9px] font-light tracking-[0.22em] uppercase text-white/50 mb-3">
               In-Person · Austin, TX · Online Worldwide
@@ -168,7 +168,7 @@ export default function Footer() {
 
         <div className="border-t border-white/15 pt-8 flex flex-col md:flex-row md:items-center md:justify-between gap-3">
           <p className="text-xs text-white/40 font-light">
-            © {year} Serafim Dog Training. All rights reserved.
+            © {year} Simplified Dog Training. All rights reserved.
           </p>
           <div className="flex items-center gap-3 text-xs text-white/30 font-light">
             <Link
@@ -178,7 +178,7 @@ export default function Footer() {
               Free Playbook
             </Link>
             <span aria-hidden="true">·</span>
-            <span>serafimdogtraining.com</span>
+            <span>simplifieddogtraining.com</span>
           </div>
         </div>
       </div>

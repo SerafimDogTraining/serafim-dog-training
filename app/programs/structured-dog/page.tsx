@@ -2,17 +2,17 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Dog Training Austin | Structured Dog Package | Serafim Dog Training",
+  title: "Dog Training Austin | Structured Dog Package | Simplified Dog Training",
   description:
     "3 sessions to build a well-structured dog from the ground up — core commands, impulse control, and a foundation for life. Austin + online.",
   alternates: {
-    canonical: "https://www.serafimdogtraining.com/programs/structured-dog",
+    canonical: "https://www.simplifieddogtraining.com/programs/structured-dog",
   },
   openGraph: {
-    title: "Structured Dog Package — Serafim Dog Training",
+    title: "Structured Dog Package — Simplified Dog Training",
     description:
       "3 sessions to build structure, core commands, and a dog set up for a successful life.",
-    url: "https://www.serafimdogtraining.com/programs/structured-dog",
+    url: "https://www.simplifieddogtraining.com/programs/structured-dog",
   },
 };
 
