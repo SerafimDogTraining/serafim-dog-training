@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 
 const CALENDLY_URL =
   process.env.NEXT_PUBLIC_CALENDLY_URL ??
-  "https://calendly.com/arthur-serafimdogtraining/15min";
+  "https://calendly.com/simplifieddogtraining/15min";
 
 export default function BookAConsultPage() {
   return (
