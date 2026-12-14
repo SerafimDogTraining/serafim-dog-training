@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 };
 
 const ACADEMY_URL =
-  "https://serafim-handler-academy.circle.so/checkout/community-member";
+  "https://simplified-handler-academy.circle.so/checkout/community-member";
 
 const GOLD_BTN =
   "inline-block text-sm tracking-wide px-8 py-4 bg-gold text-forest hover:bg-gold-light transition-colors duration-200 font-semibold rounded-sm";
