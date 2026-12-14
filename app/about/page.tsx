@@ -30,6 +30,10 @@ const values = [
   },
 ];
 
+// Trainer cards are hidden until the trainers' names, bios and photos are in.
+// Set this to true to show the Meet the Trainers section again.
+const SHOW_TRAINERS = false;
+
 // TRAINERS — placeholder cards until names, roles, bios and photos are in.
 // To fill one in: set name, role and bio, put the photo in
 // public/images/trainers/ (portrait, about 4:5) and set photo to its path,
@@ -138,6 +142,8 @@ export default function AboutPage() {
       {/* Trainers */}
       <section className="bg-offwhite py-24 md:py-28">
         <div className="max-w-6xl mx-auto px-6">
+          {SHOW_TRAINERS && (
+          <>
           <div className="max-w-2xl mb-12">
             <p className="text-gold text-xs uppercase tracking-[0.28em] font-medium mb-6">
               Meet the Trainers
@@ -195,9 +201,11 @@ export default function AboutPage() {
               </div>
             ))}
           </div>
+          </>
+          )}
 
           {/* Values */}
-          <p className="text-gold text-xs uppercase tracking-[0.28em] font-medium mt-20 mb-6">
+          <p className={`text-gold text-xs uppercase tracking-[0.28em] font-medium mb-6 ${SHOW_TRAINERS ? "mt-20" : ""}`}>
             How We Work
           </p>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
