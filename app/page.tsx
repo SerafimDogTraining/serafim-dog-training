@@ -100,7 +100,7 @@ const testimonials = [
     name: "Milo Bonebrake",
     initials: "MB",
     quote:
-      "I loved training with Serafim Dog Training. From our first evaluation phone call to going over everything, I felt constantly supported. He met me where I was, and he was truly great with my dog. I would recommend him to anyone.",
+      "I loved training with Simplified Dog Training. From our first evaluation phone call to going over everything, I felt constantly supported. He met me where I was, and he was truly great with my dog. I would recommend him to anyone.",
   },
   {
     name: "Jaz Martinez",
@@ -124,7 +124,7 @@ const testimonials = [
     name: "Shelly Vincent",
     initials: "SV",
     quote:
-      "I used a couple of trainers for my puppy and was reluctant to do it virtually, but the guidance Serafim has given me has been great. My dog is developing quickly with the behaviors we want. I will continue to use him.",
+      "I used a couple of trainers for my puppy and was reluctant to do it virtually, but the guidance Arthur has given me has been great. My dog is developing quickly with the behaviors we want. I will continue to use him.",
   },
 ];
 
@@ -417,7 +417,7 @@ export default function HomePage() {
           <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-10">
             <div className="max-w-xl">
               <p className="text-gold text-xs uppercase tracking-[0.28em] font-medium mb-5">
-                Serafim Handler Academy
+                Simplified Handler Academy
               </p>
               <h2 className="font-display text-4xl md:text-5xl text-forest font-medium leading-tight mb-5">
                 Train your dog alongside our team.

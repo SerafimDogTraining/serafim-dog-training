@@ -3,12 +3,12 @@ import Image from "next/image";
 import WinsCarousel from "@/components/WinsCarousel";
 
 export const metadata: Metadata = {
-  title: "Serafim Handler Academy — Train Your Dog Alongside Our Team",
+  title: "Simplified Handler Academy — Train Your Dog Alongside Our Team",
   description:
     "Real-world obedience. Structured training. Direct access to our trainers and a community of serious handlers. $20/month, cancel anytime.",
   alternates: { canonical: "https://www.simplifieddogtraining.com/community" },
   openGraph: {
-    title: "Serafim Handler Academy — Train Your Dog Alongside Our Team",
+    title: "Simplified Handler Academy — Train Your Dog Alongside Our Team",
     description:
       "Real-world obedience. Structured training. Direct access to our trainers and a community of serious handlers.",
     url: "https://www.simplifieddogtraining.com/community",
@@ -71,7 +71,7 @@ const reviews = [
     initial: "M",
     name: "Milo Bonebrake",
     color: "#4A78C0",
-    text: "I loved training with Serafim Dog Training. From our first evaluation phone call to going over everything, I felt constantly supported. He met me where I was, and he was truly great with my dog. I would recommend him to anyone.",
+    text: "I loved training with Simplified Dog Training. From our first evaluation phone call to going over everything, I felt constantly supported. He met me where I was, and he was truly great with my dog. I would recommend him to anyone.",
   },
   {
     initial: "R",
@@ -89,7 +89,7 @@ const reviews = [
     initial: "S",
     name: "Shelly Vincent",
     color: "#5A9B7A",
-    text: "I used a couple of trainers for my puppy and was reluctant to do it virtually, but the guidance Serafim has given me has been great. My dog is developing quickly with the behaviors we want. I will continue to use him.",
+    text: "I used a couple of trainers for my puppy and was reluctant to do it virtually, but the guidance Arthur has given me has been great. My dog is developing quickly with the behaviors we want. I will continue to use him.",
   },
   {
     initial: "J",
@@ -179,7 +179,7 @@ export default function CommunityPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16 items-center">
             <div className="order-2 md:order-1">
               <p className="text-gold text-xs uppercase tracking-[0.28em] font-medium mb-6">
-                Serafim Handler Academy
+                Simplified Handler Academy
               </p>
               <h1 className="font-display text-4xl md:text-5xl lg:text-6xl text-white font-medium leading-[1.05] tracking-tight mb-6">
                 Build a dog you can actually{" "}
@@ -239,7 +239,7 @@ export default function CommunityPage() {
               className="absolute inset-0 w-full h-full"
               allow="autoplay; fullscreen; picture-in-picture"
               allowFullScreen
-              title="Serafim Handler Academy"
+              title="Simplified Handler Academy"
             />
           </div>
           <div className="text-center mt-8">
@@ -500,7 +500,7 @@ export default function CommunityPage() {
             <div className="overflow-hidden rounded-sm border border-white/10 shadow-2xl bg-white/5">
               <Image
                 src="/images/community-courses-preview.png"
-                alt="Serafim Handler Academy course library preview"
+                alt="Simplified Handler Academy course library preview"
                 width={1204}
                 height={907}
                 unoptimized
@@ -576,7 +576,7 @@ export default function CommunityPage() {
               rel="noopener noreferrer"
               className="block w-full text-sm md:text-base tracking-wide px-8 py-5 bg-forest text-white hover:bg-forest-light transition-colors duration-200 font-semibold rounded-sm"
             >
-              Join Serafim Handler Academy
+              Join Simplified Handler Academy
             </a>
             <p className="text-charcoal-muted text-xs font-light mt-5 leading-relaxed">
               Hosted on Circle. You&apos;ll get instant access to the
