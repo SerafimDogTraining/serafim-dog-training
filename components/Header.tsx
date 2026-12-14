@@ -83,7 +83,7 @@ export default function Header() {
               onError={() => setLogoError(true)}
             />
           ) : (
-            <div className="flex flex-col">
+            <div className="flex flex-col py-5">
               <span
                 className={`font-display text-xl font-semibold tracking-wide transition-colors duration-200 group-hover:text-gold ${
                   scrolled || !isHeroPage ? "text-forest" : "text-white"
