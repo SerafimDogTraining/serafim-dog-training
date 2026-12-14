@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "You're on the List | Serafim Dog Training",
-  description: "You've reserved your founding spot in the Serafim Dog Training community.",
+  title: "You're on the List | Simplified Dog Training",
+  description: "You've reserved your founding spot in the Simplified Dog Training community.",
   robots: {
     index: false,
     follow: false,

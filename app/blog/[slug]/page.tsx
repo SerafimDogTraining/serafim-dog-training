@@ -22,12 +22,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: post.title,
     description: post.excerpt,
     alternates: {
-      canonical: `https://www.serafimdogtraining.com/blog/${slug}`,
+      canonical: `https://www.simplifieddogtraining.com/blog/${slug}`,
     },
     openGraph: {
-      title: `${post.title} — Serafim Dog Training`,
+      title: `${post.title} — Simplified Dog Training`,
       description: post.excerpt,
-      url: `https://www.serafimdogtraining.com/blog/${slug}`,
+      url: `https://www.simplifieddogtraining.com/blog/${slug}`,
       type: "article",
       publishedTime: post.date,
       ...(post.coverImage && { images: [{ url: post.coverImage }] }),
@@ -49,14 +49,14 @@ export default async function BlogPostPage({ params }: Props) {
     description: post.excerpt,
     datePublished: post.date,
     author: {
-      "@type": "Person",
-      name: "Arthur Serafim",
-      url: "https://www.serafimdogtraining.com/about",
+      "@type": "Organization",
+      name: "Simplified Dog Training",
+      url: "https://www.simplifieddogtraining.com",
     },
     publisher: {
       "@type": "Organization",
-      name: "Serafim Dog Training",
-      url: "https://www.serafimdogtraining.com",
+      name: "Simplified Dog Training",
+      url: "https://www.simplifieddogtraining.com",
     },
     ...(post.coverImage && { image: post.coverImage }),
   };
@@ -124,12 +124,12 @@ export default async function BlogPostPage({ params }: Props) {
         <div className="max-w-3xl mx-auto px-6">
           <div className="flex items-center gap-4 mb-12 pb-8 border-b border-offwhite-soft">
             <div className="w-10 h-10 rounded-full bg-forest flex items-center justify-center shrink-0">
-              <span className="text-white text-xs font-semibold">A</span>
+              <span className="text-white text-xs font-semibold">S</span>
             </div>
             <div>
-              <p className="text-sm font-semibold text-charcoal">Arthur Serafim</p>
+              <p className="text-sm font-semibold text-charcoal">Simplified Dog Training</p>
               <p className="text-xs text-charcoal-muted font-light">
-                Dog Trainer · Austin, TX & Online
+                Dog Training · Austin, TX & Online
               </p>
             </div>
           </div>

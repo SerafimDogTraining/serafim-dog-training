@@ -2,18 +2,18 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Dog Behavioral Correction Austin | Reactive Dog Training | Serafim",
+  title: "Dog Behavioral Correction Austin | Reactive Dog Training | Simplified Dog Training",
   description:
     "Fix reactive, aggressive, or anxious dog behavior at the root. Expert behavioral correction in Austin, TX — in-person and online. Book a free consult.",
   alternates: {
     canonical:
-      "https://www.serafimdogtraining.com/programs/behavioral-correction",
+      "https://www.simplifieddogtraining.com/programs/behavioral-correction",
   },
   openGraph: {
-    title: "Behavioral Correction Program — Serafim Dog Training",
+    title: "Behavioral Correction Program — Simplified Dog Training",
     description:
       "Correct reactive, aggressive, or anxious behavior — we go to the root cause, not just the surface.",
-    url: "https://www.serafimdogtraining.com/programs/behavioral-correction",
+    url: "https://www.simplifieddogtraining.com/programs/behavioral-correction",
   },
 };
 
@@ -177,9 +177,9 @@ export default function BehavioralCorrectionPage() {
                 7-Day Money-Back Guarantee
               </p>
               <p className="text-charcoal-light font-light leading-relaxed text-sm">
-                If you&apos;re not satisfied within 7 days of your first session, I&apos;ll refund you in full. Refund requests must be submitted in writing to{" "}
-                <a href="mailto:arthur@serafimdogtraining.com" className="text-forest hover:text-gold transition-colors underline underline-offset-2">
-                  arthur@serafimdogtraining.com
+                If you&apos;re not satisfied within 7 days of your first session, we&apos;ll refund you in full. Refund requests must be submitted in writing to{" "}
+                <a href="mailto:contact@simplifieddogtraining.com" className="text-forest hover:text-gold transition-colors underline underline-offset-2">
+                  contact@simplifieddogtraining.com
                 </a>{" "}
                 and include your full name, the date of your first session, and your reason for requesting a refund.
               </p>
@@ -196,7 +196,7 @@ export default function BehavioralCorrectionPage() {
             They need structure, not suppression.&rdquo;
           </p>
           <p className="text-gold text-xs uppercase tracking-widest font-medium">
-            — Arthur Serafim
+            — Arthur Serafim, Founder
           </p>
         </div>
       </section>

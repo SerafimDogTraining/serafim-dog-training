@@ -17,6 +17,10 @@ const mainLinks = [
   { href: "/community", label: "Community" },
 ];
 
+// Simplified lockup: cream on the transparent hero header, forest everywhere
+// else. If the SVG fails to load, the text wordmark below shows instead.
+const USE_LOGO_IMAGE = true;
+
 export default function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [programsOpen, setProgramsOpen] = useState(false);
@@ -65,24 +69,29 @@ export default function Header() {
       <div className="max-w-6xl mx-auto px-6 py-0 flex items-center justify-between">
         {/* Logo */}
         <Link href="/" className="flex items-center leading-none group">
-          {!logoError ? (
+          {USE_LOGO_IMAGE && !logoError ? (
             <Image
-              src={!scrolled && isHeroPage ? "/images/logo-white.png" : "/images/logo.png"}
-              alt="Serafim Dog Training"
-              width={320}
-              height={128}
-              className="object-contain h-[128px] w-auto -my-6"
+              src={
+                !scrolled && isHeroPage
+                  ? "/images/brand/simplified-lockup-cream.svg"
+                  : "/images/brand/simplified-lockup-forest.svg"
+              }
+              alt="Simplified Dog Training"
+              width={292}
+              height={100}
+              unoptimized
+              className="object-contain h-[52px] w-auto my-3"
               priority
               onError={() => setLogoError(true)}
             />
           ) : (
-            <div className="flex flex-col">
+            <div className="flex flex-col py-5">
               <span
                 className={`font-display text-xl font-semibold tracking-wide transition-colors duration-200 group-hover:text-gold ${
                   scrolled || !isHeroPage ? "text-forest" : "text-white"
                 }`}
               >
-                Serafim Dog Training
+                Simplified Dog Training
               </span>
               <span
                 className={`text-[9px] font-sans font-medium tracking-[0.22em] uppercase mt-0.5 transition-colors duration-200 ${

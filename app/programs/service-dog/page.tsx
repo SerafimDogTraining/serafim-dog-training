@@ -3,17 +3,17 @@ import Image from "next/image";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Service Dog Training Austin | Task-Trained Service Dogs | Serafim",
+  title: "Service Dog Training Austin | Task-Trained Service Dogs | Simplified Dog Training",
   description:
     "Austin service dog training — task work, public access, and handler education. Build a reliable service or therapy dog. Book a free consult.",
   alternates: {
-    canonical: "https://www.serafimdogtraining.com/programs/service-dog",
+    canonical: "https://www.simplifieddogtraining.com/programs/service-dog",
   },
   openGraph: {
-    title: "Service Dog Program — Serafim Dog Training",
+    title: "Service Dog Program — Simplified Dog Training",
     description:
       "Service and therapy dog training — in person in Austin, online everywhere. Real task training, public access, and handler education.",
-    url: "https://www.serafimdogtraining.com/programs/service-dog",
+    url: "https://www.simplifieddogtraining.com/programs/service-dog",
   },
 };
 
@@ -50,7 +50,7 @@ const faqs = [
   },
   {
     q: "Do I need to be present for training sessions?",
-    a: "Yes — handler education is non-negotiable. You are part of the program. A service dog that only works for me is not a service dog for you.",
+    a: "Yes — handler education is non-negotiable. You are part of the program. A service dog that only works for our trainer is not a service dog for you.",
   },
 ];
 
@@ -189,9 +189,9 @@ export default function ServiceDogPage() {
                 7-Day Money-Back Guarantee
               </p>
               <p className="text-charcoal-light font-light leading-relaxed text-sm">
-                If you&apos;re not satisfied within 7 days of your first session, I&apos;ll refund you in full. Refund requests must be submitted in writing to{" "}
-                <a href="mailto:arthur@serafimdogtraining.com" className="text-forest hover:text-gold transition-colors underline underline-offset-2">
-                  arthur@serafimdogtraining.com
+                If you&apos;re not satisfied within 7 days of your first session, we&apos;ll refund you in full. Refund requests must be submitted in writing to{" "}
+                <a href="mailto:contact@simplifieddogtraining.com" className="text-forest hover:text-gold transition-colors underline underline-offset-2">
+                  contact@simplifieddogtraining.com
                 </a>{" "}
                 and include your full name, the date of your first session, and your reason for requesting a refund.
               </p>

@@ -2,22 +2,22 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Dog Training Austin | Structured Dog Package | Serafim Dog Training",
+  title: "Dog Training Austin | Structured Dog Package | Simplified Dog Training",
   description:
     "3 sessions to build a well-structured dog from the ground up — core commands, impulse control, and a foundation for life. Austin + online.",
   alternates: {
-    canonical: "https://www.serafimdogtraining.com/programs/structured-dog",
+    canonical: "https://www.simplifieddogtraining.com/programs/structured-dog",
   },
   openGraph: {
-    title: "Structured Dog Package — Serafim Dog Training",
+    title: "Structured Dog Package — Simplified Dog Training",
     description:
       "3 sessions to build structure, core commands, and a dog set up for a successful life.",
-    url: "https://www.serafimdogtraining.com/programs/structured-dog",
+    url: "https://www.simplifieddogtraining.com/programs/structured-dog",
   },
 };
 
 const whatIsIncluded = [
-  "3 sessions 1-on-1 with me",
+  "3 sessions 1-on-1 with a Simplified trainer",
   "How to build structure and clear boundaries from day one",
   "The core commands every dog needs — and how to teach them correctly",
   "Impulse control foundations",
@@ -43,7 +43,7 @@ const faqs = [
   },
   {
     q: "Do I need to be present?",
-    a: "Yes. You're part of the training. A dog that only listens to me is not a trained dog for you — handler education is built into every session.",
+    a: "Yes. You're part of the training. A dog that only listens to our trainer is not a trained dog for you — handler education is built into every session.",
   },
   {
     q: "What if I need more than 3 sessions?",
@@ -173,9 +173,9 @@ export default function StructuredDogPage() {
                 7-Day Money-Back Guarantee
               </p>
               <p className="text-charcoal-light font-light leading-relaxed text-sm">
-                If you&apos;re not satisfied within 7 days of your first session, I&apos;ll refund you in full. Refund requests must be submitted in writing to{" "}
-                <a href="mailto:arthur@serafimdogtraining.com" className="text-forest hover:text-gold transition-colors underline underline-offset-2">
-                  arthur@serafimdogtraining.com
+                If you&apos;re not satisfied within 7 days of your first session, we&apos;ll refund you in full. Refund requests must be submitted in writing to{" "}
+                <a href="mailto:contact@simplifieddogtraining.com" className="text-forest hover:text-gold transition-colors underline underline-offset-2">
+                  contact@simplifieddogtraining.com
                 </a>{" "}
                 and include your full name, the date of your first session, and your reason for requesting a refund.
               </p>
@@ -192,7 +192,7 @@ export default function StructuredDogPage() {
             your dog the clarity to succeed.&rdquo;
           </p>
           <p className="text-gold text-xs uppercase tracking-widest font-medium">
-            — Arthur Serafim
+            — Arthur Serafim, Founder
           </p>
         </div>
       </section>

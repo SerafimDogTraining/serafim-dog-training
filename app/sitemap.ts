@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { getAllPosts } from "@/lib/blog";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = "https://www.serafimdogtraining.com";
+  const base = "https://www.simplifieddogtraining.com";
   const now = new Date();
 
   const staticRoutes: MetadataRoute.Sitemap = [

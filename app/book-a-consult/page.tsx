@@ -4,15 +4,15 @@ import Image from "next/image";
 export const metadata: Metadata = {
   title: "Book a Free Consult",
   description:
-    "Schedule a free 15-minute call with Arthur Serafim. No obligation — just an honest conversation about your dog and what's possible.",
+    "Schedule a free 15-minute call with our team. No obligation — just an honest conversation about your dog and what's possible.",
   alternates: {
-    canonical: "https://www.serafimdogtraining.com/book-a-consult",
+    canonical: "https://www.simplifieddogtraining.com/book-a-consult",
   },
   openGraph: {
-    title: "Book a Free Consult — Serafim Dog Training",
+    title: "Book a Free Consult — Simplified Dog Training",
     description:
-      "Schedule a free 15-min call with Arthur Serafim — in person in Austin or online.",
-    url: "https://www.serafimdogtraining.com/book-a-consult",
+      "Schedule a free 15-min call with our team — in person in Austin or online.",
+    url: "https://www.simplifieddogtraining.com/book-a-consult",
   },
 };
 
@@ -44,7 +44,7 @@ export default function BookAConsultPage() {
               <div className="relative overflow-hidden rounded-sm aspect-[4/5] shadow-2xl">
                 <Image
                   src="/images/arthur-korra-hero.jpg"
-                  alt="Arthur Serafim with Korra"
+                  alt="Arthur Serafim, founder of Simplified, with Korra"
                   fill
                   className="object-cover"
                   sizes="(max-width: 768px) 100vw, 50vw"
@@ -70,7 +70,7 @@ export default function BookAConsultPage() {
               {
                 step: "02",
                 title: "Get an honest assessment",
-                body: "I'll give you a straight answer on whether your dog is a fit for our programs, and which one makes the most sense.",
+                body: "We'll give you a straight answer on whether your dog is a fit for our programs, and which one makes the most sense.",
               },
               {
                 step: "03",
@@ -115,7 +115,7 @@ export default function BookAConsultPage() {
             style={{ minHeight: "700px" }}
           >
             <iframe
-              src={`${CALENDLY_URL}?embed_domain=serafimdogtraining.com&embed_type=Inline&hide_gdpr_banner=1`}
+              src={`${CALENDLY_URL}?embed_domain=simplifieddogtraining.com&embed_type=Inline&hide_gdpr_banner=1`}
               width="100%"
               height="700"
               frameBorder="0"
@@ -127,10 +127,10 @@ export default function BookAConsultPage() {
           <p className="text-center text-xs text-charcoal-muted font-light mt-6">
             Can&apos;t find a time? Email us at{" "}
             <a
-              href="mailto:arthur@serafimdogtraining.com"
+              href="mailto:contact@simplifieddogtraining.com"
               className="text-forest hover:text-gold transition-colors"
             >
-              arthur@serafimdogtraining.com
+              contact@simplifieddogtraining.com
             </a>
           </p>
         </div>
