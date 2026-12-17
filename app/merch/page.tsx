@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import Gallery, { type GalleryPhoto } from "./Gallery";
 import Link from "next/link";
 import SizePicker, { type SizeOption } from "./SizePicker";
+import LaunchGate from "./LaunchGate";
 
 /* ------------------------------------------------------------------
    MERCH CONFIG: everything Arthur needs to fill in lives here.
@@ -32,6 +33,11 @@ const SIZES: SizeOption[] = [
 // Flip to true when the page is ready to go public. While false, the page
 // is hidden from Google (it can still be opened by its address).
 const IS_LIVE = false;
+
+// Drop time: the size buttons appear on their own at this moment (no redeploy).
+// Sunday, Dec 20, 2026 at 12:00 PM Central (CST = UTC-6).
+const LAUNCH_AT = "2026-12-20T12:00:00-06:00";
+const LAUNCH_LABEL = "Sunday, Dec 20 at 12 PM CST";
 
 /* ------------------------------------------------------------------ */
 
@@ -166,7 +172,13 @@ export default function MerchPage() {
                 </p>
               </div>
 
-              <SizePicker sizes={SIZES} />
+              <p className="text-sm font-light text-charcoal-muted mb-6">
+                Fit: the model in the photos is 6&apos;2&quot; and 180 lbs, wearing a size L.
+              </p>
+
+              <LaunchGate launchAt={LAUNCH_AT} launchLabel={LAUNCH_LABEL}>
+                <SizePicker sizes={SIZES} />
+              </LaunchGate>
             </div>
           </div>
         </div>
