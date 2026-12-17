@@ -134,7 +134,7 @@ function MerchSignupForm() {
         <button
           type="submit"
           disabled={state === "loading"}
-          className="px-6 py-3 rounded-sm bg-gold text-forest text-sm font-semibold tracking-wide hover:bg-gold-light transition-colors disabled:opacity-60"
+          className="whitespace-nowrap px-6 py-3 rounded-sm bg-gold text-forest text-sm font-semibold tracking-wide hover:bg-gold-light transition-colors disabled:opacity-60"
         >
           {state === "loading" ? "Saving…" : "Notify me"}
         </button>
