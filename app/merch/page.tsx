@@ -21,10 +21,10 @@ const FREE_SHIPPING = true;
 // then paste each URL here. Leave "" until the link exists.
 // Set soldOut: true to grey out a size when it runs out.
 const SIZES: SizeOption[] = [
-  // Stock for sale (37 shirts; Arthur keeps one M, one L, one XL): set each Stripe link's payment limit to these.
+  // Stock for sale (35 shirts; Arthur keeps one M, three L, one XL): set each Stripe link's payment limit to these.
   { size: "S", href: "" }, // TODO: Stripe Payment Link for Small (5 in stock)
   { size: "M", href: "" }, // TODO: Stripe Payment Link for Medium (12 in stock)
-  { size: "L", href: "" }, // TODO: Stripe Payment Link for Large (9 in stock)
+  { size: "L", href: "" }, // TODO: Stripe Payment Link for Large (7 in stock)
   { size: "XL", href: "" }, // TODO: Stripe Payment Link for XL (11 in stock)
 ];
 
