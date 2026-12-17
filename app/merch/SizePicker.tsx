@@ -15,8 +15,8 @@ type SizePickerProps = {
 
 /**
  * Size buttons + a buy button that sends the buyer to the Stripe Payment
- * Link for the size they picked. Quantity is chosen on Stripe's checkout
- * page (turn on "Let customers adjust quantity" on each Payment Link).
+ * Link for the size they picked. Each Payment Link sells one shirt per
+ * checkout, so its payment limit matches the stock for that size.
  */
 export default function SizePicker({ sizes }: SizePickerProps) {
   const [selected, setSelected] = useState<string | null>(null);
@@ -76,8 +76,8 @@ export default function SizePicker({ sizes }: SizePickerProps) {
       )}
 
       <p className="text-sm font-light text-charcoal-muted mt-4 leading-relaxed">
-        You&apos;ll choose how many shirts on the secure Stripe checkout page.
-        Want two different sizes? Check out once for each size.
+        Each checkout on the secure Stripe page is one shirt. Want more than
+        one? Check out once for each shirt.
       </p>
     </div>
   );

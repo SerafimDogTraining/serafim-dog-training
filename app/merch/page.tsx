@@ -13,8 +13,8 @@ import SizePicker, { type SizeOption } from "./SizePicker";
 const SHIRT_NAME = "Korra & Iroh Tee";
 const SHIRT_DESCRIPTION =
   "The first official Korra and Iroh merch."; // TODO: fabric, fit, color
-const SHIRT_PRICE: number | null = 50; // PROPOSED: $50, waiting on Arthur's OK
-// PROPOSED: shipping is free (set the Stripe shipping rate to $0), waiting on Arthur's OK
+const SHIRT_PRICE: number | null = 50; // Approved by Arthur Dec 17; Texas sales tax is added at Stripe checkout
+// Free shipping, approved by Arthur Dec 17
 const FREE_SHIPPING = true;
 
 // One Stripe Payment Link per size. Create them in Stripe → Payment Links,
@@ -22,10 +22,11 @@ const FREE_SHIPPING = true;
 // Set soldOut: true to grey out a size when it runs out.
 const SIZES: SizeOption[] = [
   // Stock for sale (35 shirts; Arthur keeps one M, three L, one XL): set each Stripe link's payment limit to these.
-  { size: "S", href: "" }, // TODO: Stripe Payment Link for Small (5 in stock)
-  { size: "M", href: "" }, // TODO: Stripe Payment Link for Medium (12 in stock)
-  { size: "L", href: "" }, // TODO: Stripe Payment Link for Large (7 in stock)
-  { size: "XL", href: "" }, // TODO: Stripe Payment Link for XL (11 in stock)
+  // One shirt per checkout; each link stops selling at its stock cap.
+  { size: "S", href: "https://buy.stripe.com/dRm28k8WjgiZ3E1eEog7e01" }, // 5 in stock
+  { size: "M", href: "https://buy.stripe.com/eVqdR2fkH8Qx2zX53Og7e02" }, // 12 in stock
+  { size: "L", href: "https://buy.stripe.com/aFa6oA4G36IpdeBeEog7e03" }, // 7 in stock
+  { size: "XL", href: "https://buy.stripe.com/6oUbIU2xVaYF8Ylbscg7e04" }, // 11 in stock
 ];
 
 // Flip to true when the page is ready to go public. While false, the page
@@ -144,7 +145,7 @@ export default function MerchPage() {
                 {SHIRT_PRICE !== null ? `$${SHIRT_PRICE}` : "Price coming soon"}
                 {FREE_SHIPPING && (
                   <span className="ml-3 align-middle text-sm font-sans font-semibold uppercase tracking-[0.18em] text-gold-dark">
-                    Free shipping
+                    Plus sales tax · Free shipping
                   </span>
                 )}
               </p>
