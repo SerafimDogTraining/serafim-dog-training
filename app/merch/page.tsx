@@ -23,10 +23,10 @@ const FREE_SHIPPING = true;
 const SIZES: SizeOption[] = [
   // Stock for sale (35 shirts; Arthur keeps one M, three L, one XL): set each Stripe link's payment limit to these.
   // One shirt per checkout; each link stops selling at its stock cap.
-  { size: "S", href: "https://buy.stripe.com/dRm28k8WjgiZ3E1eEog7e01" }, // 5 in stock
-  { size: "M", href: "https://buy.stripe.com/eVqdR2fkH8Qx2zX53Og7e02" }, // 12 in stock
-  { size: "L", href: "https://buy.stripe.com/aFa6oA4G36IpdeBeEog7e03" }, // 7 in stock
-  { size: "XL", href: "https://buy.stripe.com/6oUbIU2xVaYF8Ylbscg7e04" }, // 11 in stock
+  { size: "S", href: "https://buy.stripe.com/4gM14ndaS6Upcie5OjgrS0X" }, // 5 in stock
+  { size: "M", href: "https://buy.stripe.com/8x25kD0o66Up962ccHgrS0Y" }, // 12 in stock
+  { size: "L", href: "https://buy.stripe.com/3cI00jgn492xeqmccHgrS0Z" }, // 7 in stock
+  { size: "XL", href: "https://buy.stripe.com/9B6bJ14Em5Ql6XUgsXgrS10" }, // 11 in stock
 ];
 
 // Flip to true when the page is ready to go public. While false, the page
