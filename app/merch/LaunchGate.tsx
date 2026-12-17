@@ -76,24 +76,26 @@ export default function LaunchGate({ launchAt, launchLabel, children }: LaunchGa
   );
 }
 
+// MailerLite embedded form "Korra & Iroh Tee Launch" (account 2294006). Public
+// endpoint, no API key on the site. The form has double opt-in on.
+const MAILERLITE_FORM_URL =
+  "https://assets.mailerlite.com/jsonp/2294006/forms/207131893530887833/subscribe";
+
 function MerchSignupForm() {
-  const [state, setState] = useState<"idle" | "loading" | "done" | "closed" | "error">("idle");
+  const [state, setState] = useState<"idle" | "loading" | "done" | "error">("idle");
 
   async function handleSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
     setState("loading");
-    const data = new FormData(e.currentTarget);
+    const email = String(new FormData(e.currentTarget).get("email") ?? "").trim();
+    const body = new FormData();
+    body.append("fields[email]", email);
+    body.append("ml-submit", "1");
+    body.append("anticsrf", "true");
     try {
-      const res = await fetch("/api/merch-signup", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          firstName: String(data.get("first_name") ?? ""),
-          email: String(data.get("email") ?? ""),
-        }),
-      });
-      if (res.ok) return setState("done");
-      if (res.status === 503) return setState("closed");
+      const res = await fetch(MAILERLITE_FORM_URL, { method: "POST", body });
+      const json = (await res.json().catch(() => null)) as { success?: boolean } | null;
+      if (res.ok && json?.success) return setState("done");
     } catch {
       // fall through
     }
@@ -102,9 +104,13 @@ function MerchSignupForm() {
 
   if (state === "done") {
     return (
-      <p className="text-forest font-semibold">
-        You&apos;re on the list. We&apos;ll email you the moment the shirts drop.
-      </p>
+      <div className="max-w-md">
+        <p className="text-forest font-semibold">Almost there. Check your inbox.</p>
+        <p className="text-sm font-light text-charcoal-muted mt-1">
+          We sent you an email to confirm your signup. Confirm it and you&apos;ll
+          hear the moment the shirts drop.
+        </p>
+      </div>
     );
   }
 
@@ -115,14 +121,6 @@ function MerchSignupForm() {
         Only 35 shirts. Leave your email and you&apos;ll hear first.
       </p>
       <div className="flex flex-col sm:flex-row gap-2">
-        <input
-          type="text"
-          name="first_name"
-          required
-          placeholder="First name"
-          aria-label="First name"
-          className="sm:w-36 px-4 py-3 border border-offwhite-soft rounded-sm text-sm text-charcoal bg-white placeholder:text-charcoal-muted focus:outline-none focus:border-forest"
-        />
         <input
           type="email"
           name="email"
@@ -139,14 +137,9 @@ function MerchSignupForm() {
           {state === "loading" ? "Saving…" : "Notify me"}
         </button>
       </div>
-      {state === "closed" && (
-        <p className="text-sm text-charcoal-muted font-light mt-2">
-          Sign-up isn&apos;t open yet. Check back soon.
-        </p>
-      )}
       {state === "error" && (
         <p className="text-sm text-red-600 font-light mt-2">
-          Something went wrong. Please try again.
+          That didn&apos;t go through. Check your email address and try again.
         </p>
       )}
     </form>
