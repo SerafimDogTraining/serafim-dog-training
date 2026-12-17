@@ -41,6 +41,8 @@ const ACADEMY_PRICE_NOTE = "$20 / month after your free month · Cancel anytime"
 const PHOTOS: GalleryPhoto[] = [
   { src: "/images/merch/shirt-front.jpg", alt: `${SHIRT_NAME}, worn, front` },
   { src: "/images/merch/shirt-back.jpg", alt: `${SHIRT_NAME}, worn, back` },
+  { src: "/images/merch/shirt-hanger-front.jpg", alt: `${SHIRT_NAME}, on a hanger, front` },
+  { src: "/images/merch/shirt-hanger-back.jpg", alt: `${SHIRT_NAME}, on a hanger, back` },
   { src: "/images/merch/shirt-front-print.jpg", alt: `${SHIRT_NAME}, front print close-up` },
   { src: "/images/merch/shirt-back-print.jpg", alt: `${SHIRT_NAME}, back print close-up` },
   { src: "/images/merch/shirt-side-left.jpg", alt: `${SHIRT_NAME}, side view` },

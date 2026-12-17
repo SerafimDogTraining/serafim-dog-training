@@ -25,7 +25,7 @@ export default function Gallery({ photos }: { photos: GalleryPhoto[] }) {
         />
       </div>
       {photos.length > 1 && (
-        <div className="grid grid-cols-4 sm:grid-cols-7 gap-2 mt-3">
+        <div className="grid grid-cols-5 gap-2 mt-3">
           {photos.map((p, i) => (
             <button
               key={p.src}
@@ -44,7 +44,7 @@ export default function Gallery({ photos }: { photos: GalleryPhoto[] }) {
                 alt=""
                 fill
                 className="object-cover"
-                sizes="(max-width: 640px) 25vw, 8vw"
+                sizes="(max-width: 768px) 20vw, 10vw"
               />
             </button>
           ))}
