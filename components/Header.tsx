@@ -15,6 +15,7 @@ const mainLinks = [
   { href: "/about", label: "About" },
   { href: "/blog", label: "Blog" },
   { href: "/community", label: "Community" },
+  { href: "/merch", label: "Merch" },
 ];
 
 // Simplified lockup: cream on the transparent hero header, forest everywhere
