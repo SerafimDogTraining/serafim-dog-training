@@ -10,9 +10,9 @@ import SizePicker, { type SizeOption } from "./SizePicker";
    Anything still marked TODO shows a "coming soon" placeholder on the page.
    ------------------------------------------------------------------ */
 
-const SHIRT_NAME = "Serafim Dog Training Tee"; // TODO: final shirt name
+const SHIRT_NAME = "Korra & Iroh Tee";
 const SHIRT_DESCRIPTION =
-  "The first official Serafim Dog Training shirt."; // TODO: fabric, fit, color
+  "The first official Korra and Iroh merch."; // TODO: fabric, fit, color
 const SHIRT_PRICE: number | null = 50; // PROPOSED: $50, waiting on Arthur's OK
 // PROPOSED: shipping is free (set the Stripe shipping rate to $0), waiting on Arthur's OK
 const FREE_SHIPPING = true;
@@ -51,14 +51,14 @@ const PHOTOS: GalleryPhoto[] = [
 ].filter((p) => existsSync(path.join(process.cwd(), "public", p.src)));
 
 const DESCRIPTION =
-  "The first official Serafim Dog Training shirt. Every order comes with a free month of Serafim Handler Academy.";
+  "The first official Korra and Iroh merch. Every order comes with a free month of Serafim Handler Academy.";
 
 export const metadata: Metadata = {
   title: "Merch",
   description: DESCRIPTION,
   alternates: { canonical: "https://www.serafimdogtraining.com/merch" },
   openGraph: {
-    title: "Serafim Dog Training Merch",
+    title: "Korra & Iroh Merch",
     description: DESCRIPTION,
     url: "https://www.serafimdogtraining.com/merch",
     images: ["/images/merch/shirt-front.jpg"],
@@ -136,7 +136,7 @@ export default function MerchPage() {
             {/* Details */}
             <div>
               <p className="text-gold-dark text-xs uppercase tracking-[0.28em] font-medium mb-4">
-                Official Merch · Limited Run
+                First Official Merch · Limited Run
               </p>
               <h1 className="font-display text-4xl md:text-5xl text-forest font-medium leading-[1.05] tracking-tight mb-4">
                 {SHIRT_NAME}
