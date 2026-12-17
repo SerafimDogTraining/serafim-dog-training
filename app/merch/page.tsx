@@ -1,7 +1,7 @@
 import { existsSync } from "node:fs";
 import path from "node:path";
 import type { Metadata } from "next";
-import Image from "next/image";
+import Gallery, { type GalleryPhoto } from "./Gallery";
 import Link from "next/link";
 import SizePicker, { type SizeOption } from "./SizePicker";
 
@@ -36,14 +36,17 @@ const IS_LIVE = false;
 
 const ACADEMY_PRICE_NOTE = "$20 / month after your free month · Cancel anytime";
 
-// Drop photos at these paths and they replace the placeholders on the next build.
-const PHOTOS = [
-  { src: "/images/merch/shirt-front.jpg", alt: `${SHIRT_NAME}, front` },
-  { src: "/images/merch/shirt-back.jpg", alt: `${SHIRT_NAME}, back` },
-].map((p) => ({
-  ...p,
-  exists: existsSync(path.join(process.cwd(), "public", p.src)),
-}));
+// Shirt photos, in gallery order. The first one is the main photo.
+// Any file missing from public/ is skipped; with none, a placeholder shows.
+const PHOTOS: GalleryPhoto[] = [
+  { src: "/images/merch/shirt-front.jpg", alt: `${SHIRT_NAME}, worn, front` },
+  { src: "/images/merch/shirt-back.jpg", alt: `${SHIRT_NAME}, worn, back` },
+  { src: "/images/merch/shirt-front-print.jpg", alt: `${SHIRT_NAME}, front print close-up` },
+  { src: "/images/merch/shirt-back-print.jpg", alt: `${SHIRT_NAME}, back print close-up` },
+  { src: "/images/merch/shirt-side-left.jpg", alt: `${SHIRT_NAME}, side view` },
+  { src: "/images/merch/shirt-side-right.jpg", alt: `${SHIRT_NAME}, other side view` },
+  { src: "/images/merch/shirt-front-wide.jpg", alt: `${SHIRT_NAME}, front, full view` },
+].filter((p) => existsSync(path.join(process.cwd(), "public", p.src)));
 
 const DESCRIPTION =
   "The first official Serafim Dog Training shirt. Every order comes with a free month of Serafim Handler Academy.";
@@ -56,6 +59,7 @@ export const metadata: Metadata = {
     title: "Serafim Dog Training Merch",
     description: DESCRIPTION,
     url: "https://www.serafimdogtraining.com/merch",
+    images: ["/images/merch/shirt-front.jpg"],
   },
   robots: { index: IS_LIVE, follow: IS_LIVE },
 };
@@ -112,8 +116,6 @@ function ShirtPlaceholder({ label }: { label: string }) {
 }
 
 export default function MerchPage() {
-  const [mainPhoto, ...otherPhotos] = PHOTOS;
-
   return (
     <>
       {/* 1. Shirt + buy */}
@@ -121,44 +123,13 @@ export default function MerchPage() {
         <div className="max-w-6xl mx-auto px-6">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16 items-start">
             {/* Photos */}
-            <div>
+            {PHOTOS.length > 0 ? (
+              <Gallery photos={PHOTOS} />
+            ) : (
               <div className="relative overflow-hidden rounded-sm aspect-[4/5] shadow-xl bg-white">
-                {mainPhoto.exists ? (
-                  <Image
-                    src={mainPhoto.src}
-                    alt={mainPhoto.alt}
-                    fill
-                    className="object-cover"
-                    sizes="(max-width: 768px) 100vw, 50vw"
-                    priority
-                  />
-                ) : (
-                  <ShirtPlaceholder label="Shirt photo coming soon" />
-                )}
+                <ShirtPlaceholder label="Shirt photo coming soon" />
               </div>
-              {otherPhotos.length > 0 && (
-                <div className="grid grid-cols-3 gap-3 mt-3">
-                  {otherPhotos.map((p) => (
-                    <div
-                      key={p.src}
-                      className="relative overflow-hidden rounded-sm aspect-square bg-white"
-                    >
-                      {p.exists ? (
-                        <Image
-                          src={p.src}
-                          alt={p.alt}
-                          fill
-                          className="object-cover"
-                          sizes="(max-width: 768px) 33vw, 16vw"
-                        />
-                      ) : (
-                        <ShirtPlaceholder label="Back" />
-                      )}
-                    </div>
-                  ))}
-                </div>
-              )}
-            </div>
+            )}
 
             {/* Details */}
             <div>
