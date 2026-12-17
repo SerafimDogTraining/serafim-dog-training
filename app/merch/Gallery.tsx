@@ -11,14 +11,16 @@ export default function Gallery({ photos }: { photos: GalleryPhoto[] }) {
 
   return (
     <div>
+      {/* The big photo is served as the original file (no resizing or
+          recompression) so it stays sharp; thumbnails use Next's optimizer. */}
       <div className="relative overflow-hidden rounded-sm aspect-[4/5] shadow-xl bg-white">
         <Image
           key={main.src}
           src={main.src}
           alt={main.alt}
           fill
+          unoptimized
           className="object-cover"
-          sizes="(max-width: 768px) 100vw, 50vw"
           priority={active === 0}
         />
       </div>
