@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { MerchFooter } from "@/components/MerchBrand";
 
 const programs = [
   { href: "/programs/structured-dog", label: "Structured Dog Package" },
@@ -59,6 +60,7 @@ export default function Footer() {
 
   if (pathname?.startsWith("/playbook")) return null;
   if (pathname?.startsWith("/off-leash-guide")) return null;
+  if (pathname?.startsWith("/merch")) return <MerchFooter />;
 
   return (
     <footer className="bg-forest text-white">

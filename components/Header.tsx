@@ -4,6 +4,7 @@ import { useState, useEffect, useRef } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
+import { MerchHeader } from "@/components/MerchBrand";
 
 const programs = [
   { href: "/programs/service-dog", label: "Service Dog Program" },
@@ -53,6 +54,7 @@ export default function Header() {
 
   if (pathname?.startsWith("/playbook")) return null;
   if (pathname?.startsWith("/off-leash-guide")) return null;
+  if (pathname?.startsWith("/merch")) return <MerchHeader />;
 
   return (
     <header
