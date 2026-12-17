@@ -28,6 +28,9 @@ export default function SizePicker({ sizes }: SizePickerProps) {
       <p className="text-xs uppercase tracking-[0.22em] font-semibold text-forest mb-3">
         Choose your size
       </p>
+      <p className="text-sm font-light text-charcoal-muted -mt-1 mb-3">
+        Fit: the model in the photos is 6&apos;2&quot; and 180 lbs, wearing a size L.
+      </p>
 
       <div className="flex flex-wrap gap-2 mb-6" role="radiogroup" aria-label="Shirt size">
         {sizes.map(({ size, soldOut }) => {
