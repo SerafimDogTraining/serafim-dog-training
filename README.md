@@ -1,6 +1,6 @@
-# Serafim Dog Training
+# Simplified Dog Training
 
-Premium dog training website for [serafimdogtraining.com](https://www.serafimdogtraining.com). Built with Next.js 16 and Tailwind CSS v4.
+Premium dog training website for [simplifieddogtraining.com](https://www.simplifieddogtraining.com). Built with Next.js 16 and Tailwind CSS v4.
 
 ---
 
@@ -20,7 +20,7 @@ Premium dog training website for [serafimdogtraining.com](https://www.serafimdog
 
 ```bash
 git clone <your-repo>
-cd serafim-dog-training
+cd simplified-dog-training
 npm install
 ```
 
@@ -34,7 +34,7 @@ Fill in the values in `.env.local`:
 
 | Variable | Description |
 |---|---|
-| `NEXT_PUBLIC_SITE_URL` | Your production URL (e.g. `https://www.serafimdogtraining.com`) |
+| `NEXT_PUBLIC_SITE_URL` | Your production URL (e.g. `https://www.simplifieddogtraining.com`) |
 | `NEXT_PUBLIC_CALENDLY_URL` | Your Calendly embed URL |
 | `NEXT_PUBLIC_SKOOL_URL` | Your Skool community URL |
 
@@ -144,7 +144,7 @@ git push
 
 ### 3. Add custom domain
 
-In Vercel → Settings → Domains → add `serafimdogtraining.com` and `www.serafimdogtraining.com`.
+In Vercel → Settings → Domains → add `simplifieddogtraining.com` and `www.simplifieddogtraining.com`.
 
 ---
 

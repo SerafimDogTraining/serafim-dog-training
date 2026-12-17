@@ -2,17 +2,17 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Advanced Dog Training Austin | The Handler Program | Serafim",
+  title: "Advanced Dog Training Austin | The Handler Program | Simplified Dog Training",
   description:
     "The most comprehensive dog training experience — 12 sessions of advanced handler education, real-world proofing, and complete transformation. Austin + online.",
   alternates: {
-    canonical: "https://www.serafimdogtraining.com/programs/handler",
+    canonical: "https://www.simplifieddogtraining.com/programs/handler",
   },
   openGraph: {
-    title: "The Handler Program — Serafim Dog Training",
+    title: "The Handler Program — Simplified Dog Training",
     description:
       "Our most comprehensive experience — deep handler education, advanced training, and complete dog transformation.",
-    url: "https://www.serafimdogtraining.com/programs/handler",
+    url: "https://www.simplifieddogtraining.com/programs/handler",
   },
 };
 
@@ -62,7 +62,7 @@ const phases = [
     number: "04",
     title: "Handler Mastery",
     description:
-      "The final phase focuses on you. By the end, you know how to read, communicate with, and lead your dog without me in the room.",
+      "The final phase focuses on you. By the end, you know how to read, communicate with, and lead your dog without a trainer in the room.",
   },
 ];
 
@@ -220,9 +220,9 @@ export default function HandlerProgramPage() {
                 7-Day Money-Back Guarantee
               </p>
               <p className="text-charcoal-light font-light leading-relaxed text-sm">
-                If you&apos;re not satisfied within 7 days of your first session, I&apos;ll refund you in full. Refund requests must be submitted in writing to{" "}
-                <a href="mailto:arthur@serafimdogtraining.com" className="text-forest hover:text-gold transition-colors underline underline-offset-2">
-                  arthur@serafimdogtraining.com
+                If you&apos;re not satisfied within 7 days of your first session, we&apos;ll refund you in full. Refund requests must be submitted in writing to{" "}
+                <a href="mailto:contact@simplifieddogtraining.com" className="text-forest hover:text-gold transition-colors underline underline-offset-2">
+                  contact@simplifieddogtraining.com
                 </a>{" "}
                 and include your full name, the date of your first session, and your reason for requesting a refund.
               </p>
@@ -239,7 +239,7 @@ export default function HandlerProgramPage() {
             well-trained team.&rdquo;
           </p>
           <p className="text-gold text-xs uppercase tracking-widest font-medium">
-            — Arthur Serafim
+            — Arthur Serafim, Founder
           </p>
         </div>
       </section>

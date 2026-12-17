@@ -5,15 +5,15 @@ import HeroSection from "@/components/HeroSection";
 import ReviewsCarousel from "@/components/ReviewsCarousel";
 
 export const metadata: Metadata = {
-  title: "Austin Dog Trainer | Service Dog Training | Serafim Dog Training",
+  title: "Austin Dog Trainer | Service Dog Training | Simplified Dog Training",
   description:
     "Expert dog training in Austin, TX. Specializing in service dogs, working dogs, and behavioral rehabilitation. Book a free 15-min consult today.",
-  alternates: { canonical: "https://www.serafimdogtraining.com" },
+  alternates: { canonical: "https://www.simplifieddogtraining.com" },
   openGraph: {
-    title: "Austin Dog Trainer | Service Dog Training | Serafim Dog Training",
+    title: "Austin Dog Trainer | Service Dog Training | Simplified Dog Training",
     description:
       "Expert dog training in Austin, TX. Specializing in service dogs, working dogs, and behavioral rehabilitation. Book a free 15-min consult today.",
-    url: "https://www.serafimdogtraining.com",
+    url: "https://www.simplifieddogtraining.com",
   },
 };
 
@@ -23,7 +23,7 @@ const offers = [
     name: "Structured Dog Package",
     price: "$800",
     features: [
-      "3 sessions 1-on-1 with me",
+      "3 sessions 1-on-1 with a Simplified trainer",
       "How to build structure from the start",
       "Best commands to focus on early",
       "How to set your dog up for a successful life",
@@ -35,7 +35,7 @@ const offers = [
     name: "Behavioral Correction",
     price: "$1,600",
     features: [
-      "6 sessions 1-on-1 with me",
+      "6 sessions 1-on-1 with a Simplified trainer",
       "Video review between sessions",
       "1 year free community access (when it launches)",
     ],
@@ -100,7 +100,7 @@ const testimonials = [
     name: "Milo Bonebrake",
     initials: "MB",
     quote:
-      "I loved training with Serafim Dog Training. From our first evaluation phone call to going over everything, I felt constantly supported. He met me where I was, and he was truly great with my dog. I would recommend him to anyone.",
+      "I loved training with Simplified Dog Training. From our first evaluation phone call to going over everything, I felt constantly supported. He met me where I was, and he was truly great with my dog. I would recommend him to anyone.",
   },
   {
     name: "Jaz Martinez",
@@ -124,7 +124,7 @@ const testimonials = [
     name: "Shelly Vincent",
     initials: "SV",
     quote:
-      "I used a couple of trainers for my puppy and was reluctant to do it virtually, but the guidance Serafim has given me has been great. My dog is developing quickly with the behaviors we want. I will continue to use him.",
+      "I used a couple of trainers for my puppy and was reluctant to do it virtually, but the guidance Arthur has given me has been great. My dog is developing quickly with the behaviors we want. I will continue to use him.",
   },
 ];
 
@@ -138,10 +138,10 @@ const trustBadges = [
 const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
-  name: "Serafim Dog Training",
+  name: "Simplified Dog Training",
   description:
     "Expert dog training — in person in Austin, online everywhere. Working dogs, service dogs, and behavioral rehabilitation.",
-  url: "https://www.serafimdogtraining.com",
+  url: "https://www.simplifieddogtraining.com",
   areaServed: [
     { "@type": "City", name: "Austin", containedInPlace: "Texas, US" },
     { "@type": "Country", name: "United States" },
@@ -302,7 +302,7 @@ export default function HomePage() {
               educated owners.&rdquo;
             </p>
             <p className="text-gold text-xs uppercase tracking-widest mt-4 font-medium">
-              — Arthur Serafim
+              — Arthur Serafim, Founder
             </p>
           </div>
         </div>
@@ -316,7 +316,7 @@ export default function HomePage() {
             {/* Bio — first on mobile, second on desktop */}
             <div className="order-1 md:order-2 mb-8 md:mb-0">
               <p className="text-gold text-xs uppercase tracking-[0.28em] font-medium mb-5">
-                About Me
+                About Us
               </p>
               <h2 className="font-display text-4xl md:text-5xl text-forest font-medium leading-tight mb-7">
                 Consistent Handlers ={" "}
@@ -324,19 +324,19 @@ export default function HomePage() {
               </h2>
               <div className="space-y-4 text-base font-light leading-relaxed text-charcoal-light mb-10">
                 <p>
-                  I started training dogs in 2020 and built my practice through
-                  results. Based in Austin, TX — I trained Korra as a service
-                  dog from a puppy, and that experience is what made me fall in
-                  love with dog training.
+                  Simplified was founded in Austin, TX by Arthur Serafim, who
+                  started training dogs in 2020 and built the practice through
+                  results. Arthur trained Korra as a service dog from a puppy,
+                  and that experience is what sparked a love of dog training.
                 </p>
                 <p>
-                  I specialize in working dogs, service dog training, and
+                  We specialize in working dogs, service dog training, and
                   behavioral rehabilitation. Every client gets a custom plan
                   built around their specific dog, their specific life, and
                   their specific goals.
                 </p>
                 <p>
-                  I don&apos;t just train dogs — I train handlers. The
+                  We don&apos;t just train dogs — we train handlers. The
                   relationship you build with your dog during this process is as
                   important as any command your dog learns.
                 </p>
@@ -365,7 +365,7 @@ export default function HomePage() {
               <div className="overflow-hidden rounded-sm h-[300px] md:h-auto md:aspect-[4/5]">
                 <Image
                   src="/images/arthur-about.jpg"
-                  alt="Arthur Serafim and Korra"
+                  alt="Arthur Serafim, founder of Simplified, with Korra"
                   width={600}
                   height={800}
                   unoptimized
@@ -417,14 +417,14 @@ export default function HomePage() {
           <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-10">
             <div className="max-w-xl">
               <p className="text-gold text-xs uppercase tracking-[0.28em] font-medium mb-5">
-                Serafim Handler Academy
+                Simplified Handler Academy
               </p>
               <h2 className="font-display text-4xl md:text-5xl text-forest font-medium leading-tight mb-5">
-                Train your dog alongside me.
+                Train your dog alongside our team.
               </h2>
               <p className="text-charcoal-light font-light text-lg leading-relaxed mb-3">
                 Structured training tracks, weekly live Q&amp;As, and a
-                real-world training library. Direct access to me and a
+                real-world training library. Direct access to our trainers and a
                 community of serious handlers.
               </p>
               <p className="text-charcoal-muted font-light text-sm">

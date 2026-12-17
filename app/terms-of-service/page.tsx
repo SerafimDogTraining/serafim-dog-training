@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Terms of Service & Client Agreement | Serafim Dog Training",
+  title: "Terms of Service & Client Agreement | Simplified Dog Training",
   description:
-    "Terms of Service and Client Agreement for Serafim Dog Training LLC. Governing law: Texas.",
+    "Terms of Service and Client Agreement for Simplified Dog Training. Governing law: Texas.",
   alternates: {
-    canonical: "https://www.serafimdogtraining.com/terms-of-service",
+    canonical: "https://www.simplifieddogtraining.com/terms-of-service",
   },
   robots: { index: false },
 };
@@ -61,11 +61,11 @@ export default function TermsOfServicePage() {
           Terms of Service & Client Agreement
         </h1>
         <p className="text-sm text-charcoal-muted mb-6">
-          Serafim Dog Training LLC · Last Updated: April 2026
+          Serafim K9 LLC d/b/a Simplified Dog Training · Last Updated: December 2026
         </p>
 
         <Notice>
-          IMPORTANT: This Agreement governs your relationship with Serafim Dog Training LLC. By submitting payment or engaging our services, you confirm that you have read and agree to these terms. A separate Liability Waiver, Release of Claims &amp; Assumption of Risk must also be signed before services begin. If you do not agree to these terms, do not submit payment and do not engage our services.
+          IMPORTANT: This Agreement governs your relationship with Serafim K9 LLC d/b/a Simplified Dog Training. By submitting payment or engaging our services, you confirm that you have read and agree to these terms. A separate Liability Waiver, Release of Claims &amp; Assumption of Risk must also be signed before services begin. If you do not agree to these terms, do not submit payment and do not engage our services.
         </Notice>
 
         <div className="h-px bg-gold my-8" />
@@ -73,10 +73,10 @@ export default function TermsOfServicePage() {
         {/* 1 */}
         <SectionHead num="1" title="Contracting Party" />
         <p className={p}>
-          The party providing services under this Agreement is Serafim Dog Training LLC, a Texas limited liability company (&ldquo;Company&rdquo;). The Company also does business under the name &ldquo;Serafim Dog Training.&rdquo; All contracts, invoices, and receipts will reflect this entity name. If Arthur Serafim signs or performs services on behalf of Company, he does so solely in his representative capacity as an owner/member of the LLC, unless this Agreement expressly provides otherwise.
+          The party providing services under this Agreement is Serafim K9 LLC, a Texas limited liability company (&ldquo;Company&rdquo;). The Company does business under the assumed name &ldquo;Simplified Dog Training.&rdquo; All contracts, invoices, and receipts will reflect this entity name. If Arthur Serafim signs or performs services on behalf of Company, he does so solely in his representative capacity as an owner/member of the LLC, unless this Agreement expressly provides otherwise.
         </p>
         <p className={p}>
-          Clients contract with the Company as an entity. References to &ldquo;trainer,&rdquo; &ldquo;Arthur,&rdquo; or &ldquo;Serafim&rdquo; in marketing materials or conversations do not alter the contracting party.
+          Clients contract with the Company as an entity. References to &ldquo;Simplified,&rdquo; to any individual trainer, or to the founder in marketing materials or conversations do not alter the contracting party.
         </p>
 
         {/* 2 */}
@@ -118,7 +118,7 @@ export default function TermsOfServicePage() {
         <p className={p}>Failed, returned, or reversed payments may incur a $35 administrative fee per occurrence. If a payment method on file is canceled, declined, or otherwise becomes invalid, Client must provide an updated method within five (5) business days of notification. Failure to do so constitutes a material breach and triggers the default provisions in Section 3.3.</p>
 
         <SubHead title="3.5  Subscription Services" />
-        <p className={p}>Online community memberships and other recurring subscription services automatically renew on the same billing day each month until canceled. Client may cancel at any time through account settings or by emailing arthur@serafimdogtraining.com. Cancellation takes effect at the end of the current billing period; no partial-month refunds are issued.</p>
+        <p className={p}>Online community memberships and other recurring subscription services automatically renew on the same billing day each month until canceled. Client may cancel at any time through account settings or by emailing contact@simplifieddogtraining.com. Cancellation takes effect at the end of the current billing period; no partial-month refunds are issued.</p>
 
         <SubHead title="3.6  Collections" />
         <p className={p}>Client agrees to be responsible for all costs of collection on past-due amounts, including reasonable attorney&apos;s fees and court costs as permitted by Texas Civil Practice and Remedies Code Chapter 38.</p>
@@ -135,7 +135,7 @@ export default function TermsOfServicePage() {
         ]} />
 
         <SubHead title="4.2  Client Cancellation" />
-        <p className={p}>If Client cancels services before program completion, Company will retain only the portion of the program fee earned per the schedule above. Any unearned portion already paid will be refunded within thirty (30) days. Cancellations must be submitted in writing to arthur@serafimdogtraining.com.</p>
+        <p className={p}>If Client cancels services before program completion, Company will retain only the portion of the program fee earned per the schedule above. Any unearned portion already paid will be refunded within thirty (30) days. Cancellations must be submitted in writing to contact@simplifieddogtraining.com.</p>
 
         <SubHead title="4.3  Session Rescheduling" />
         <p className={p}>Sessions canceled or rescheduled with less than 24 hours&apos; notice are forfeited and counted as completed for earned-fee purposes. Sessions canceled with more than 24 hours&apos; notice may be rescheduled within 30 days, subject to Company availability.</p>
@@ -147,12 +147,12 @@ export default function TermsOfServicePage() {
         <p className={p}>Company reserves the right to cancel, suspend, or refuse services at its sole discretion if: (a) the dog poses a safety risk to the trainer or others; (b) information provided by Client was inaccurate or incomplete; (c) Client fails to follow trainer instructions; (d) payment fails; or (e) Client engages in abusive or threatening behavior. Where Company cancels for reasons not the result of Client breach, Company will refund any unearned portion of the fee per the earned-fee schedule.</p>
 
         <SubHead title="4.6  Money-Back Guarantee (Online Community Only)" />
-        <p className={p}>If applicable to Client&apos;s purchase, the online community membership offers a 7-day money-back guarantee. Refund requests must be submitted in writing to arthur@serafimdogtraining.com within 7 days of initial purchase. After 7 days, no refunds are issued. This guarantee applies only to online community memberships.</p>
+        <p className={p}>If applicable to Client&apos;s purchase, the online community membership offers a 7-day money-back guarantee. Refund requests must be submitted in writing to contact@simplifieddogtraining.com within 7 days of initial purchase. After 7 days, no refunds are issued. This guarantee applies only to online community memberships.</p>
 
         {/* 5 */}
         <SectionHead num="5" title="Payment Disputes & Chargebacks" />
         <SubHead title="5.1  Required Pre-Dispute Notice" />
-        <p className={p}>Client agrees to notify Company in writing of any billing concern at arthur@serafimdogtraining.com and allow fourteen (14) days for Company to investigate and respond before initiating a payment dispute or chargeback through Client&apos;s bank or card issuer, except where applicable consumer protection law requires a shorter response period.</p>
+        <p className={p}>Client agrees to notify Company in writing of any billing concern at contact@simplifieddogtraining.com and allow fourteen (14) days for Company to investigate and respond before initiating a payment dispute or chargeback through Client&apos;s bank or card issuer, except where applicable consumer protection law requires a shorter response period.</p>
 
         <SubHead title="5.2  Underlying Payment Obligations" />
         <p className={p}>Initiating a chargeback or payment dispute does not cancel Client&apos;s underlying contractual payment obligations under this Agreement.</p>
@@ -249,13 +249,13 @@ export default function TermsOfServicePage() {
 
         {/* 11 */}
         <SectionHead num="11" title="Service Dog Training — Scope of Services & Shared Responsibility" />
-        <p className={p}>Serafim Dog Training LLC provides professional service dog training with the goal of preparing dogs for public access and task performance. Company will work collaboratively with Client to develop the skills, behaviors, and task reliability associated with increased environmental exposure and field readiness.</p>
+        <p className={p}>Company provides professional service dog training with the goal of preparing dogs for public access and task performance. Company will work collaboratively with Client to develop the skills, behaviors, and task reliability associated with increased environmental exposure and field readiness.</p>
         <p className={p}>Client acknowledges that consistent and reliable performance in public environments depends substantially on the handler&apos;s continued practice, reinforcement, and application of training methods outside of scheduled sessions. Company cannot guarantee outcomes that are contingent on work performed by Client between and after sessions.</p>
         <p className={p}>
-          Serafim Dog Training LLC may provide guidance, feedback, or opinion regarding a dog&apos;s progress and readiness for increased exposure to public environments.{" "}
+          Company may provide guidance, feedback, or opinion regarding a dog&apos;s progress and readiness for increased exposure to public environments.{" "}
           <strong className="uppercase">HOWEVER, SUCH GUIDANCE DOES NOT CONSTITUTE A GUARANTEE, CERTIFICATION, OR REPRESENTATION THAT THE DOG IS SAFE, NON-AGGRESSIVE, OR SUITABLE FOR PUBLIC INTERACTION IN ALL CIRCUMSTANCES.</strong>
         </p>
-        <p className={p}>Serafim Dog Training LLC does not certify, evaluate for legal compliance, or guarantee that any dog meets the requirements of the Americans with Disabilities Act or any other applicable law governing service animals.</p>
+        <p className={p}>Company does not certify, evaluate for legal compliance, or guarantee that any dog meets the requirements of the Americans with Disabilities Act or any other applicable law governing service animals.</p>
         <p className={p}>The decision to present a dog as a service animal, emotional support animal, or therapy dog, expose the dog to public environments, or rely on the dog in any public or third-party setting is made solely at Client&apos;s discretion. Client accepts full responsibility and liability for the dog&apos;s behavior in all environments, INCLUDING situations where Client relied on training guidance, feedback, or opinions provided by Company.</p>
 
         {/* 12 */}
@@ -280,7 +280,7 @@ export default function TermsOfServicePage() {
 
         {/* 14 */}
         <SectionHead num="14" title="Intellectual Property" />
-        <p className={p}>All training materials, written guides, video content, methodologies, frameworks, and proprietary content provided by Company are the exclusive intellectual property of Serafim Dog Training LLC and Arthur Serafim. Client is granted a limited, non-exclusive, non-transferable license to use these materials for Client&apos;s personal training use only. Client may NOT:</p>
+        <p className={p}>All training materials, written guides, video content, methodologies, frameworks, and proprietary content provided by Company are the exclusive intellectual property of Company and Arthur Serafim. Client is granted a limited, non-exclusive, non-transferable license to use these materials for Client&apos;s personal training use only. Client may NOT:</p>
         <Bullets items={[
           "Reproduce, distribute, share, or sell any materials.",
           "Use the materials to train other dogs commercially.",
@@ -313,7 +313,7 @@ export default function TermsOfServicePage() {
         {/* 18 */}
         <SectionHead num="18" title="Dispute Resolution" />
         <SubHead title="18.1  Informal Resolution" />
-        <p className={p}>The parties agree to first attempt to resolve any dispute through good-faith written communication. Any dispute must be raised in writing to arthur@serafimdogtraining.com within 30 days of the event giving rise to it. Company will respond within 14 days.</p>
+        <p className={p}>The parties agree to first attempt to resolve any dispute through good-faith written communication. Any dispute must be raised in writing to contact@simplifieddogtraining.com within 30 days of the event giving rise to it. Company will respond within 14 days.</p>
 
         <SubHead title="18.2  Governing Law" />
         <p className={p}>This Agreement is governed by and construed in accordance with the laws of the State of Texas, without regard to conflict-of-law principles.</p>
@@ -359,7 +359,7 @@ export default function TermsOfServicePage() {
         </div>
 
         <div className="mt-12 text-center text-xs text-charcoal-muted border-t border-offwhite-soft pt-8">
-          Serafim Dog Training LLC &middot; serafimdogtraining.com &middot; arthur@serafimdogtraining.com &middot; Austin, TX
+          Serafim K9 LLC d/b/a Simplified Dog Training &middot; simplifieddogtraining.com &middot; contact@simplifieddogtraining.com &middot; Austin, TX
         </div>
 
       </div>

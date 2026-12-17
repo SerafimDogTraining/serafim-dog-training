@@ -2,7 +2,6 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { MerchFooter } from "@/components/MerchBrand";
 
 const programs = [
   { href: "/programs/structured-dog", label: "Structured Dog Package" },
@@ -12,7 +11,7 @@ const programs = [
 ];
 
 const companyLinks = [
-  { href: "/about", label: "About Me" },
+  { href: "/about", label: "About Us" },
   { href: "/blog", label: "Blog" },
   { href: "/community", label: "Community" },
   { href: "/book", label: "Book a Free Consult" },
@@ -26,7 +25,7 @@ const legalLinks = [
 
 const socials = [
   {
-    href: "https://www.instagram.com/serafimdogtraining",
+    href: "https://www.instagram.com/simplified.dog.training",
     label: "Instagram",
     icon: (
       <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -35,7 +34,7 @@ const socials = [
     ),
   },
   {
-    href: "https://www.tiktok.com/@serafimdogtraining",
+    href: "https://www.tiktok.com/@simplified.dog.training",
     label: "TikTok",
     icon: (
       <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -60,7 +59,6 @@ export default function Footer() {
 
   if (pathname?.startsWith("/playbook")) return null;
   if (pathname?.startsWith("/off-leash-guide")) return null;
-  if (pathname?.startsWith("/merch")) return <MerchFooter />;
 
   return (
     <footer className="bg-forest text-white">
@@ -68,9 +66,14 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-10 mb-10">
           {/* Brand */}
           <div className="md:col-span-1">
-            <div className="font-display text-xl font-semibold text-white mb-1">
-              Serafim Dog Training
-            </div>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/images/brand/simplified-lockup-cream.svg"
+              alt="Simplified Dog Training"
+              width={292}
+              height={100}
+              className="h-14 w-auto mb-3"
+            />
             <div className="text-[9px] font-light tracking-[0.22em] uppercase text-white/50 mb-3">
               In-Person · Austin, TX · Online Worldwide
             </div>
@@ -99,7 +102,7 @@ export default function Footer() {
                 </a>
               ))}
               <a
-                href="mailto:arthur@serafimdogtraining.com"
+                href="mailto:contact@simplifieddogtraining.com"
                 aria-label="Email"
                 className="text-white/50 hover:text-gold transition-colors duration-200"
               >
@@ -170,7 +173,7 @@ export default function Footer() {
 
         <div className="border-t border-white/15 pt-8 flex flex-col md:flex-row md:items-center md:justify-between gap-3">
           <p className="text-xs text-white/40 font-light">
-            © {year} Serafim Dog Training. All rights reserved.
+            © {year} Simplified Dog Training. All rights reserved.
           </p>
           <div className="flex items-center gap-3 text-xs text-white/30 font-light">
             <Link
@@ -180,7 +183,7 @@ export default function Footer() {
               Free Playbook
             </Link>
             <span aria-hidden="true">·</span>
-            <span>serafimdogtraining.com</span>
+            <span>simplifieddogtraining.com</span>
           </div>
         </div>
       </div>

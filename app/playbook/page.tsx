@@ -8,13 +8,13 @@ export const metadata: Metadata = {
   description:
     "Get the free Handler's Playbook and discover 5 habits that separate reliable dogs from trained ones.",
   alternates: {
-    canonical: "https://www.serafimdogtraining.com/playbook",
+    canonical: "https://www.simplifieddogtraining.com/playbook",
   },
   openGraph: {
     title: "The Handler's Playbook — Free Guide",
     description:
       "5 habits that separate reliable dogs from trained ones. Free PDF, instant delivery.",
-    url: "https://www.serafimdogtraining.com/playbook",
+    url: "https://www.simplifieddogtraining.com/playbook",
   },
   robots: {
     index: true,

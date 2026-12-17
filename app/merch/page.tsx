@@ -51,17 +51,16 @@ const PHOTOS: GalleryPhoto[] = [
 ].filter((p) => existsSync(path.join(process.cwd(), "public", p.src)));
 
 const DESCRIPTION =
-  "The first official Korra and Iroh merch. Every order comes with a free month of Handler Academy.";
+  "The first official Korra and Iroh merch. Every order comes with a free month of Simplified Handler Academy.";
 
 export const metadata: Metadata = {
-  title: { absolute: "Korra & Iroh Merch" },
+  title: "Korra & Iroh Merch",
   description: DESCRIPTION,
-  alternates: { canonical: "https://www.serafimdogtraining.com/merch" },
+  alternates: { canonical: "https://www.simplifieddogtraining.com/merch" },
   openGraph: {
     title: "Korra & Iroh Merch",
-    siteName: "Korra & Iroh",
     description: DESCRIPTION,
-    url: "https://www.serafimdogtraining.com/merch",
+    url: "https://www.simplifieddogtraining.com/merch",
   },
   robots: { index: IS_LIVE, follow: IS_LIVE },
 };
@@ -92,7 +91,7 @@ const steps = [
   },
   {
     title: "Join the Academy",
-    body: "Enter the code when you join Handler Academy, and your first month is free.",
+    body: "Enter the code when you join Simplified Handler Academy, and your first month is free.",
   },
 ];
 
@@ -156,7 +155,7 @@ export default function MerchPage() {
               {/* Perk callout */}
               <div className="mb-8 rounded-sm border border-gold bg-gold/10 px-5 py-4">
                 <p className="text-forest font-semibold">
-                  Every order comes with a free month of Handler Academy
+                  Every order comes with a free month of Simplified Handler Academy
                 </p>
                 <p className="text-sm text-charcoal-light font-light mt-1">
                   Your code shows on the order confirmation right after checkout.{" "}
@@ -180,7 +179,7 @@ export default function MerchPage() {
               Included with every order
             </p>
             <h2 className="font-display text-3xl md:text-5xl text-white font-medium leading-tight mb-6">
-              A free month inside Handler Academy
+              A free month inside Simplified Handler Academy
             </h2>
             <p className="text-white/75 font-light text-lg leading-relaxed max-w-2xl mx-auto">
               Train your dog alongside me and a community of serious handlers,

@@ -3,9 +3,9 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
-    "Serafim Dog Training privacy policy. We collect name, email, and inquiry information. We do not sell your data.",
+    "Simplified Dog Training privacy policy. We collect name, email, and inquiry information. We do not sell your data.",
   alternates: {
-    canonical: "https://www.serafimdogtraining.com/privacy-policy",
+    canonical: "https://www.simplifieddogtraining.com/privacy-policy",
   },
   robots: { index: false },
 };
@@ -29,7 +29,7 @@ export default function PrivacyPolicyPage() {
             {
               title: "1. Overview",
               content:
-                "Serafim Dog Training (\"we,\" \"us,\" or \"our\") is committed to handling your personal information with care and transparency. This Privacy Policy describes what information we collect, how we use it, and your rights with respect to that information. By visiting this website or submitting a consultation request, you acknowledge and agree to the practices described in this policy.",
+                "Simplified Dog Training (\"we,\" \"us,\" or \"our\") is committed to handling your personal information with care and transparency. This Privacy Policy describes what information we collect, how we use it, and your rights with respect to that information. By visiting this website or submitting a consultation request, you acknowledge and agree to the practices described in this policy.",
             },
             {
               title: "2. Information We Collect",
@@ -59,7 +59,7 @@ export default function PrivacyPolicyPage() {
             {
               title: "7. Your Rights",
               content:
-                "Depending on your location, you may have the right to access, correct, or request deletion of your personal information. To exercise any of these rights, contact us at arthur@serafimdogtraining.com.",
+                "Depending on your location, you may have the right to access, correct, or request deletion of your personal information. To exercise any of these rights, contact us at contact@simplifieddogtraining.com.",
             },
             {
               title: "8. Cookies",
@@ -74,7 +74,7 @@ export default function PrivacyPolicyPage() {
             {
               title: "10. Contact",
               content:
-                "If you have questions about this Privacy Policy, contact us at arthur@serafimdogtraining.com.",
+                "If you have questions about this Privacy Policy, contact us at contact@simplifieddogtraining.com.",
             },
           ].map((section) => (
             <div key={section.title}>
