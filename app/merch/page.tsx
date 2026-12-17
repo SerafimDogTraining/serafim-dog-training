@@ -32,7 +32,7 @@ const SIZES: SizeOption[] = [
 
 // Flip to true when the page is ready to go public. While false, the page
 // is hidden from Google (it can still be opened by its address).
-const IS_LIVE = false;
+const IS_LIVE = true;
 
 // Drop time: the size buttons appear on their own at this moment (no redeploy).
 // Sunday, Dec 20, 2026 at 12:00 PM Central (CST = UTC-6).
