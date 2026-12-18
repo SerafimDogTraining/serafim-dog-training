@@ -118,7 +118,7 @@ function MerchSignupForm() {
     <form onSubmit={handleSubmit} className="max-w-md">
       <p className="text-forest font-semibold mb-1">Get an email when it drops</p>
       <p className="text-sm font-light text-charcoal-muted mb-3">
-        Only 35 shirts. Leave your email and you&apos;ll hear first.
+        ItOnly 35 shirts. Leave your email and you&apos;ll hear first.apos;s a limited run. Leave your email and youOnly 35 shirts. Leave your email and you&apos;ll hear first.apos;ll hear first.
       </p>
       <div className="flex flex-col sm:flex-row gap-2">
         <input
